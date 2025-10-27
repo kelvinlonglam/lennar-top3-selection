@@ -1,0 +1,182 @@
+/* Accessibility & Focus */
+.focus-ring:focus-visible {
+  outline: 2px solid rgb(59 130 246);
+  outline-offset: 2px;
+}
+
+/* Accessible chip variants */
+.chip-green {
+  @apply bg-emerald-100 text-emerald-900;
+}
+
+.chip-violet {
+  @apply bg-violet-100 text-violet-900;
+}
+
+.chip-blue {
+  @apply bg-blue-100 text-blue-900;
+}
+
+.chip-amber {
+  @apply bg-amber-100 text-amber-900;
+}
+
+.chip-red {
+  @apply bg-red-100 text-red-900;
+}
+
+/* Progress bar with label */
+.bar {
+  @apply relative w-full bg-gray-200 rounded-full h-2 overflow-visible;
+}
+
+.bar-fill {
+  @apply h-full bg-blue-600 rounded-full transition-all duration-300;
+}
+
+.bar-label {
+  @apply absolute right-0 top-0 transform translate-x-full pl-2 text-xs font-medium text-gray-700;
+}
+
+/* Button hierarchy */
+.btn-primary {
+  @apply bg-green-600 hover:bg-green-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed focus-ring min-w-0;
+}
+
+.btn-secondary {
+  @apply bg-white hover:bg-gray-50 text-gray-700 font-medium py-2 px-4 rounded-lg border border-gray-300 transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed focus-ring min-w-0;
+}
+
+.btn-danger {
+  @apply bg-red-600 hover:bg-red-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed focus-ring min-w-0;
+}
+
+.btn-tertiary {
+  @apply text-blue-600 hover:text-blue-700 hover:underline font-medium focus-ring;
+}
+
+/* Compact button size modifier */
+.btn-sm {
+  @apply h-10 px-3 text-sm leading-5 gap-1.5 whitespace-nowrap;
+}
+
+.btn-icon-16 > svg {
+  @apply w-4 h-4;
+}
+
+/* Input styles */
+.input {
+  @apply block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 focus-ring;
+}
+
+.input.mono {
+  @apply font-mono text-sm;
+}
+
+/* Text utilities */
+.text-muted {
+  @apply text-gray-600;
+}
+
+/* Card visual hierarchy (I-22) */
+.card {
+  @apply rounded-xl ring-1 ring-slate-200 bg-white shadow-sm transition-all duration-200;
+}
+
+.card:hover,
+.card:focus-within {
+  @apply shadow-md -translate-y-0.5;
+}
+
+.section {
+  @apply mt-6 first:mt-0;
+}
+
+.section-title {
+  @apply text-sm font-semibold text-slate-900;
+}
+
+.divider {
+  @apply h-px bg-slate-100 my-4;
+}
+
+/* Typography tokens (I-29) */
+.h2 {
+  @apply text-xl leading-7 font-semibold text-slate-900;
+}
+
+.h3 {
+  @apply text-base leading-6 font-semibold text-slate-900;
+}
+
+.body {
+  @apply text-sm leading-6 text-slate-600;
+}
+
+.num {
+  @apply tabular-nums;
+}
+
+/* Additional chip variants (I-23, I-26) */
+.chip-neutral {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-slate-100 text-slate-700;
+}
+
+/* Confidence chips (I-23) */
+.confidence-high {
+  @apply bg-emerald-100 text-emerald-900;
+}
+
+.confidence-medium {
+  @apply bg-amber-100 text-amber-900;
+}
+
+.confidence-low {
+  @apply bg-rose-100 text-rose-900;
+}
+
+/* Link utility */
+.link {
+  @apply text-blue-600 hover:text-blue-700 hover:underline text-sm font-medium cursor-pointer focus-ring;
+}
+
+/* Icon utilities (I-32) */
+.icon-sm {
+  @apply w-4 h-4;
+}
+
+.icon-btn {
+  @apply p-1 rounded-full hover:bg-slate-100 transition-colors duration-200;
+}
+
+/* Non-SVG round badges for score numbers (I-CIRC3) */
+.score-badge {
+  @apply inline-flex items-center justify-center rounded-full bg-blue-600 text-white font-semibold tabular-nums select-none;
+  width: 26px;
+  height: 26px;
+  line-height: 1;
+  font-size: 12px;
+  padding: 2px;
+}
+
+.score-badge--sm {
+  width: 24px;
+  height: 24px;
+  font-size: 11px;
+  padding: 2px;
+}
+
+.score-badge--lg {
+  width: 32px;
+  height: 32px;
+  font-size: 14px;
+  padding: 3px;
+}
+
+/* Reduced motion (I-30) */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

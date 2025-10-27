@@ -1,0 +1,3899 @@
+[
+  {
+    "candId": "SM_001",
+    "name": "Shawn Rodriguez",
+    "email": "shawnrodriguez@example.com",
+    "location": {
+      "city": "Stockton",
+      "state": "CA",
+      "milesToWorksite": 63
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-03",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "M-F days",
+      "Weekends",
+      "Evenings",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Shawn Rodriguez\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Schedule creation",
+      "Blueprint review",
+      "Stakeholder updates",
+      "CRM usage",
+      "Lead follow-up",
+      "Real estate license (if not required)",
+      "CRM"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 6.0,
+    "lastRelevantMonthsAgo": 9,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-18",
+      "overallPercentile": 0.435,
+      "subscales": {
+        "salesDrive": 0.441,
+        "serviceOrientation": 0.424,
+        "problemSolving": 0.415
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_SAC",
+    "silverTags": [
+      "Runner-up",
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_002",
+    "name": "Payton Sanchez",
+    "email": "paytonsanchez@example.com",
+    "location": {
+      "city": "Denver",
+      "state": "CO",
+      "milesToWorksite": 61
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-25",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-call rotation",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Payton Sanchez\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": "data:text/plain;base64,UGF5dG9uIFNhbmNoZXoKCkV4cGVyaWVuY2UgSGlnaGxpZ2h0czoKLSBEaWFnbm9zZWQgaG9tZW93bmVyIGlzc3Vlczsgc2NoZWR1bGVkIHRyYWRlIHBhcnRuZXJzIHRvIGNvbXBsZXRlIHdhcnJhbnR5IHdvcmsuCi0gTWFpbnRhaW5lZCBkZXRhaWxlZCBzZXJ2aWNlIGxvZ3MgYW5kIGRlbGl2ZXJlZCBwcm9hY3RpdmUgdXBkYXRlcy4KLSBEZS1lc2NhbGF0ZWQgY29tcGxleCBzaXR1YXRpb25zIHRvIHByb3RlY3QgTlBTIGFuZCBzYXRpc2ZhY3Rpb24uCi0gRXZhbHVhdGVkIHBhcnRuZXIgcGVyZm9ybWFuY2UgYW5kIHByb3ZpZGVkIGZlZWRiYWNrIHRvIG1hbmFnZW1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIHdhcnJhbnR5L3NlcnZpY2UgY29vcmRpbmF0aW9uIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBjdXN0b21lciBjb21tdW5pY2F0aW9uICYgZGUtZXNjYWxhdGlvbiBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggc2NoZWR1bGluZyB0cmFkZXMgaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQu",
+    "resumeFileName": "Payton_Sanchez_Resume.txt",
+    "parsedSkills": [
+      "Customer communication & de-escalation",
+      "Warranty systems",
+      "Warranty systems experience",
+      "Customer communication",
+      "Documentation & follow-up",
+      "Scheduling trades",
+      "Bilingual (job-related)",
+      "Vendor management",
+      "Safety audits",
+      "Basic construction components knowledge"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 9.4,
+    "lastRelevantMonthsAgo": 10,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-25",
+      "overallPercentile": 0.814,
+      "subscales": {
+        "serviceOrientation": 0.725,
+        "conscientiousness": 0.78,
+        "problemSolving": 0.808
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_NV_LV",
+    "silverTags": [
+      "Great culture add"
+    ]
+  },
+  {
+    "candId": "SM_003",
+    "name": "Parker Robinson",
+    "email": "parkerrobinson@example.com",
+    "location": {
+      "city": "Stockton",
+      "state": "CA",
+      "milesToWorksite": 13
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-10",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "On-call rotation",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Parker Robinson\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Customer communication & de-escalation",
+      "Warranty systems",
+      "Warranty systems experience",
+      "Blueprint review",
+      "Documentation & follow-up",
+      "Warranty/service coordination",
+      "Scheduling trades",
+      "Bilingual (job-related)",
+      "Safety audits",
+      "Basic construction components knowledge"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 10.5,
+    "lastRelevantMonthsAgo": 3,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-02",
+      "overallPercentile": 0.417,
+      "subscales": {
+        "serviceOrientation": 0.393,
+        "conscientiousness": 0.229,
+        "problemSolving": 0.235
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_FL_JAX",
+    "silverTags": [
+      "Runner-up",
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_004",
+    "name": "Skyler Sanchez",
+    "email": "skylersanchez@example.com",
+    "location": {
+      "city": "El Paso",
+      "state": "TX",
+      "milesToWorksite": 20
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-17",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Weekends",
+      "Evenings",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Skyler Sanchez\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Builder sales experience",
+      "Procore",
+      "Consultative selling",
+      "Lead qualification",
+      "Schedule creation",
+      "Weekend availability",
+      "Issue triage",
+      "Real estate license (if not required)",
+      "CRM usage",
+      "Vendor management",
+      "CRM"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 10.1,
+    "lastRelevantMonthsAgo": 12,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-02",
+      "overallPercentile": 0.363,
+      "subscales": {
+        "salesDrive": 0.395,
+        "serviceOrientation": 0.298,
+        "problemSolving": 0.286
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_NV_HEN",
+    "silverTags": [
+      "Strong assessment",
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_005",
+    "name": "Dakota Thompson",
+    "email": "dakotathompson@example.com",
+    "location": {
+      "city": "Tampa",
+      "state": "FL",
+      "milesToWorksite": 55
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-02",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "M-F days",
+      "Early mornings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Dakota Thompson\n\nExperience Highlights:\n- Led community builds coordinating 27 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": "data:text/plain;base64,RGFrb3RhIFRob21wc29uCgpFeHBlcmllbmNlIEhpZ2hsaWdodHM6Ci0gTGVkIGNvbW11bml0eSBidWlsZHMgY29vcmRpbmF0aW5nIDI3IHRyYWRlIHBhcnRuZXJzOyBlbnN1cmVkIHNjaGVkdWxlIGFkaGVyZW5jZS4KLSBJbXBsZW1lbnRlZCBzYWZldHkgcHJvZ3JhbSB3aXRoIHplcm8gbG9zdC10aW1lIGluY2lkZW50czsgbWFpbnRhaW5lZCBjb2RlIGNvbXBsaWFuY2UuCi0gUmV2aWV3ZWQgYmx1ZXByaW50cyBhbmQgY29uZHVjdGVkIHByZS1jbG9zZSBpbnNwZWN0aW9uczsgcmVzb2x2ZWQgcHVuY2ggaXRlbXMuCi0gTWFuYWdlZCBjb3N0IGNvbnRyb2xzIGFuZCBhcHByb3ZlZCBQT3MgYW5kIGNoYW5nZSBvcmRlcnMuCi0gRXhwZXJpZW5jZSB3aXRoIHZlbmRvci90cmFkZSBtYW5hZ2VtZW50IGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBzY2hlZHVsZSBtYW5hZ2VtZW50IGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBzYWZldHkgJiBjb2RlIGNvbXBsaWFuY2UgaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQu",
+    "resumeFileName": "Dakota_Thompson_Resume.txt",
+    "parsedSkills": [
+      "Blueprint/plan reading",
+      "Schedule management",
+      "Safety & code compliance",
+      "Trade scheduling",
+      "Punch/warranty coordination",
+      "Cost management",
+      "Procore or Bluebeam",
+      "Inspection scheduling"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 6.9,
+    "lastRelevantMonthsAgo": 9,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-24",
+      "overallPercentile": 0.844,
+      "subscales": {
+        "safety": 0.771,
+        "problemSolving": 0.766,
+        "conscientiousness": 0.707
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_TX_CC",
+    "silverTags": [
+      "Strong assessment",
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_006",
+    "name": "Alex Harris",
+    "email": "alexharris@example.com",
+    "location": {
+      "city": "Columbia",
+      "state": "SC",
+      "milesToWorksite": 48
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-17",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Weekends",
+      "Early mornings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Alex Harris\n\nExperience Highlights:\n- Led community builds coordinating 46 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Blueprint/plan reading",
+      "Schedule management",
+      "Bluebeam",
+      "Schedule creation",
+      "Cost management",
+      "Inspection management",
+      "Lead follow-up",
+      "Vendor management",
+      "Procore or Bluebeam"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 10.0,
+    "lastRelevantMonthsAgo": 2,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-02",
+      "overallPercentile": 0.425,
+      "subscales": {
+        "safety": 0.337,
+        "problemSolving": 0.371,
+        "conscientiousness": 0.331
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_TX_CC",
+    "silverTags": [
+      "Great culture add"
+    ]
+  },
+  {
+    "candId": "SM_007",
+    "name": "Logan Clark",
+    "email": "loganclark@example.com",
+    "location": {
+      "city": "Stockton",
+      "state": "CA",
+      "milesToWorksite": 75
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-06",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Weekends",
+      "Early mornings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Logan Clark\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": "data:text/plain;base64,TG9nYW4gQ2xhcmsKCkV4cGVyaWVuY2UgSGlnaGxpZ2h0czoKLSBEaWFnbm9zZWQgaG9tZW93bmVyIGlzc3Vlczsgc2NoZWR1bGVkIHRyYWRlIHBhcnRuZXJzIHRvIGNvbXBsZXRlIHdhcnJhbnR5IHdvcmsuCi0gTWFpbnRhaW5lZCBkZXRhaWxlZCBzZXJ2aWNlIGxvZ3MgYW5kIGRlbGl2ZXJlZCBwcm9hY3RpdmUgdXBkYXRlcy4KLSBEZS1lc2NhbGF0ZWQgY29tcGxleCBzaXR1YXRpb25zIHRvIHByb3RlY3QgTlBTIGFuZCBzYXRpc2ZhY3Rpb24uCi0gRXZhbHVhdGVkIHBhcnRuZXIgcGVyZm9ybWFuY2UgYW5kIHByb3ZpZGVkIGZlZWRiYWNrIHRvIG1hbmFnZW1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIHdhcnJhbnR5L3NlcnZpY2UgY29vcmRpbmF0aW9uIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBjdXN0b21lciBjb21tdW5pY2F0aW9uICYgZGUtZXNjYWxhdGlvbiBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggc2NoZWR1bGluZyB0cmFkZXMgaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQu",
+    "resumeFileName": "Logan_Clark_Resume.txt",
+    "parsedSkills": [
+      "Scheduling trades",
+      "Safety audits",
+      "CRM"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 2.2,
+    "lastRelevantMonthsAgo": 1,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-02",
+      "overallPercentile": 0.521,
+      "subscales": {
+        "serviceOrientation": 0.486,
+        "conscientiousness": 0.559,
+        "problemSolving": 0.604
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_GA_PER",
+    "silverTags": [
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_008",
+    "name": "Sloane Perez",
+    "email": "sloaneperez@example.com",
+    "location": {
+      "city": "Memphis",
+      "state": "TN",
+      "milesToWorksite": 50
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-29",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Evenings",
+      "On-site presence",
+      "Weekends",
+      "M-F days",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Sloane Perez\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Safety audits",
+      "Warranty systems",
+      "Lead qualification",
+      "Schedule creation",
+      "Weekend availability",
+      "CRM usage",
+      "Real estate license (if not required)",
+      "Mortgage basics understanding",
+      "Inspection scheduling"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 9.4,
+    "lastRelevantMonthsAgo": 10,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-25",
+      "overallPercentile": 0.565,
+      "subscales": {
+        "salesDrive": 0.607,
+        "serviceOrientation": 0.662,
+        "problemSolving": 0.613
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_SAC",
+    "silverTags": [
+      "Great culture add"
+    ]
+  },
+  {
+    "candId": "SM_009",
+    "name": "Toby Phillips",
+    "email": "tobyphillips@example.com",
+    "location": {
+      "city": "Atlanta",
+      "state": "GA",
+      "milesToWorksite": 39
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-29",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "On-call rotation",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Toby Phillips\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": "data:text/plain;base64,VG9ieSBQaGlsbGlwcwoKRXhwZXJpZW5jZSBIaWdobGlnaHRzOgotIERpYWdub3NlZCBob21lb3duZXIgaXNzdWVzOyBzY2hlZHVsZWQgdHJhZGUgcGFydG5lcnMgdG8gY29tcGxldGUgd2FycmFudHkgd29yay4KLSBNYWludGFpbmVkIGRldGFpbGVkIHNlcnZpY2UgbG9ncyBhbmQgZGVsaXZlcmVkIHByb2FjdGl2ZSB1cGRhdGVzLgotIERlLWVzY2FsYXRlZCBjb21wbGV4IHNpdHVhdGlvbnMgdG8gcHJvdGVjdCBOUFMgYW5kIHNhdGlzZmFjdGlvbi4KLSBFdmFsdWF0ZWQgcGFydG5lciBwZXJmb3JtYW5jZSBhbmQgcHJvdmlkZWQgZmVlZGJhY2sgdG8gbWFuYWdlbWVudC4KLSBFeHBlcmllbmNlIHdpdGggd2FycmFudHkvc2VydmljZSBjb29yZGluYXRpb24gaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIGN1c3RvbWVyIGNvbW11bmljYXRpb24gJiBkZS1lc2NhbGF0aW9uIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBzY2hlZHVsaW5nIHRyYWRlcyBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4=",
+    "resumeFileName": "Toby_Phillips_Resume.txt",
+    "parsedSkills": [
+      "Customer communication & de-escalation",
+      "Schedule creation",
+      "Blueprint review",
+      "Trade scheduling",
+      "Warranty/service coordination",
+      "Safety audits",
+      "CRM",
+      "Basic construction components knowledge"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 10.8,
+    "lastRelevantMonthsAgo": 8,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-05",
+      "overallPercentile": 0.545,
+      "subscales": {
+        "serviceOrientation": 0.504,
+        "conscientiousness": 0.365,
+        "problemSolving": 0.445
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_NV_LV",
+    "silverTags": [
+      "Great culture add",
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_010",
+    "name": "Finley Brown",
+    "email": "finleybrown@example.com",
+    "location": {
+      "city": "Birmingham",
+      "state": "AL",
+      "milesToWorksite": 43
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-03",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Evenings",
+      "Weekends",
+      "On-call rotation",
+      "Early mornings",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Finley Brown\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": "data:text/plain;base64,RmlubGV5IEJyb3duCgpFeHBlcmllbmNlIEhpZ2hsaWdodHM6Ci0gUXVhbGlmaWVkIGxlYWRzIGFuZCBtYW5hZ2VkIENSTSBwaXBlbGluZSBmcm9tIGZpcnN0IHZpc2l0IHRvIGNsb3NlLgotIEV4ZWN1dGVkIGNvbW11bml0eSBvdXRyZWFjaCBhbmQgcmVhbHRvciBwYXJ0bmVyc2hpcHMgdG8gc2VsZi1nZW5lcmF0ZSBsZWFkcy4KLSBHdWlkZWQgYnV5ZXJzIHRocm91Z2ggbW9ydGdhZ2UgcHJlLXF1YWxpZmljYXRpb24gYW5kIHB1cmNoYXNlIGFncmVlbWVudHMuCi0gTWFpbnRhaW5lZCBXZWxjb21lIEhvbWUgQ2VudGVyIGFuZCBtb2RlbCBob21lIHJlYWRpbmVzcy4KLSBFeHBlcmllbmNlIHdpdGggbGVhZCBxdWFsaWZpY2F0aW9uIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBjb25zdWx0YXRpdmUgc2VsbGluZyBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggY3JtIHVzYWdlIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50Lg==",
+    "resumeFileName": "Finley_Brown_Resume.txt",
+    "parsedSkills": [
+      "Consultative selling",
+      "Lead qualification",
+      "Weekend availability",
+      "Stakeholder updates",
+      "CRM usage",
+      "CRM"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 7.4,
+    "lastRelevantMonthsAgo": 0,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-25",
+      "overallPercentile": 0.701,
+      "subscales": {
+        "salesDrive": 0.658,
+        "serviceOrientation": 0.66,
+        "problemSolving": 0.693
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_NV_HEN",
+    "silverTags": [
+      "Great culture add",
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_011",
+    "name": "Devin Perez",
+    "email": "devinperez@example.com",
+    "location": {
+      "city": "Portland",
+      "state": "OR",
+      "milesToWorksite": 28
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-14",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Weekends",
+      "Evenings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Devin Perez\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Customer communication & de-escalation",
+      "Warranty systems experience",
+      "Customer communication",
+      "Blueprint review",
+      "Documentation & follow-up",
+      "Warranty/service coordination",
+      "Scheduling trades",
+      "Stakeholder updates",
+      "Trade scheduling",
+      "Bilingual (job-related)",
+      "Quality control",
+      "Basic construction components knowledge"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 7.6,
+    "lastRelevantMonthsAgo": 13,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-11",
+      "overallPercentile": 0.683,
+      "subscales": {
+        "serviceOrientation": 0.631,
+        "conscientiousness": 0.668,
+        "problemSolving": 0.59
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_GA_PER",
+    "silverTags": [
+      "Strong assessment",
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_012",
+    "name": "Avery Hill",
+    "email": "averyhill@example.com",
+    "location": {
+      "city": "Salt Lake City",
+      "state": "UT",
+      "milesToWorksite": 71
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-12-01",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "M-F days",
+      "On-site presence",
+      "Weekends",
+      "Early mornings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Avery Hill\n\nExperience Highlights:\n- Led community builds coordinating 22 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Blueprint/plan reading",
+      "Procore",
+      "Schedule management",
+      "Bluebeam",
+      "Cost management",
+      "Inspection management",
+      "Safety audits"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 4.4,
+    "lastRelevantMonthsAgo": 2,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-13",
+      "overallPercentile": 0.358,
+      "subscales": {
+        "safety": 0.347,
+        "problemSolving": 0.302,
+        "conscientiousness": 0.358
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_TX_SAT",
+    "silverTags": [
+      "Great culture add"
+    ]
+  },
+  {
+    "candId": "SM_013",
+    "name": "Drew Sanchez",
+    "email": "drewsanchez@example.com",
+    "location": {
+      "city": "Reno",
+      "state": "NV",
+      "milesToWorksite": 73
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-18",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Weekends",
+      "Evenings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Drew Sanchez\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Procore",
+      "Consultative selling",
+      "Bluebeam",
+      "Schedule creation",
+      "Weekend availability",
+      "Stakeholder updates",
+      "CRM usage"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 8.9,
+    "lastRelevantMonthsAgo": 14,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-30",
+      "overallPercentile": 0.38,
+      "subscales": {
+        "salesDrive": 0.408,
+        "serviceOrientation": 0.312,
+        "problemSolving": 0.42
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_SAC",
+    "silverTags": [
+      "Strong assessment"
+    ]
+  },
+  {
+    "candId": "SM_014",
+    "name": "Riley Lewis",
+    "email": "rileylewis@example.com",
+    "location": {
+      "city": "Albuquerque",
+      "state": "NM",
+      "milesToWorksite": 68
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-09",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Weekends",
+      "Evenings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Riley Lewis\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Builder sales experience",
+      "Safety audits",
+      "Lead qualification",
+      "Customer communication",
+      "Weekend availability",
+      "Issue triage",
+      "CRM usage",
+      "Vendor management",
+      "Mortgage basics understanding",
+      "CRM"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 9.0,
+    "lastRelevantMonthsAgo": 8,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-21",
+      "overallPercentile": 0.879,
+      "subscales": {
+        "salesDrive": 0.768,
+        "serviceOrientation": 0.853,
+        "problemSolving": 0.698
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_NV_HEN",
+    "silverTags": [
+      "Great culture add",
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_015",
+    "name": "Ari Brown",
+    "email": "aribrown@example.com",
+    "location": {
+      "city": "San Jose",
+      "state": "CA",
+      "milesToWorksite": 60
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-27",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Evenings",
+      "On-site presence",
+      "Weekends",
+      "On-call rotation",
+      "Early mornings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Ari Brown\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Builder sales experience",
+      "Consultative selling",
+      "Schedule creation",
+      "Stakeholder updates",
+      "Lead follow-up",
+      "Real estate license (if not required)",
+      "Mortgage basics understanding",
+      "Quality control",
+      "CRM"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 7.5,
+    "lastRelevantMonthsAgo": 6,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-19",
+      "overallPercentile": 0.547,
+      "subscales": {
+        "salesDrive": 0.615,
+        "serviceOrientation": 0.564,
+        "problemSolving": 0.488
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_LAT",
+    "silverTags": [
+      "Great culture add"
+    ]
+  },
+  {
+    "candId": "SM_016",
+    "name": "Lane Harris",
+    "email": "laneharris@example.com",
+    "location": {
+      "city": "Atlanta",
+      "state": "GA",
+      "milesToWorksite": 68
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-17",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Weekends",
+      "Evenings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Lane Harris\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Customer communication & de-escalation",
+      "Warranty systems",
+      "Warranty systems experience",
+      "Trade scheduling",
+      "Documentation & follow-up",
+      "Warranty/service coordination",
+      "Scheduling trades",
+      "Bilingual (job-related)",
+      "Vendor management",
+      "Lead follow-up",
+      "Basic construction components knowledge"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 9.3,
+    "lastRelevantMonthsAgo": 4,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-20",
+      "overallPercentile": 0.63,
+      "subscales": {
+        "serviceOrientation": 0.576,
+        "conscientiousness": 0.614,
+        "problemSolving": 0.494
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_FL_JAX",
+    "silverTags": [
+      "Local market",
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_017",
+    "name": "Sasha Garcia",
+    "email": "sashagarcia@example.com",
+    "location": {
+      "city": "Savannah",
+      "state": "GA",
+      "milesToWorksite": 48
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-22",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Evenings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Sasha Garcia\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": "data:text/plain;base64,U2FzaGEgR2FyY2lhCgpFeHBlcmllbmNlIEhpZ2hsaWdodHM6Ci0gUXVhbGlmaWVkIGxlYWRzIGFuZCBtYW5hZ2VkIENSTSBwaXBlbGluZSBmcm9tIGZpcnN0IHZpc2l0IHRvIGNsb3NlLgotIEV4ZWN1dGVkIGNvbW11bml0eSBvdXRyZWFjaCBhbmQgcmVhbHRvciBwYXJ0bmVyc2hpcHMgdG8gc2VsZi1nZW5lcmF0ZSBsZWFkcy4KLSBHdWlkZWQgYnV5ZXJzIHRocm91Z2ggbW9ydGdhZ2UgcHJlLXF1YWxpZmljYXRpb24gYW5kIHB1cmNoYXNlIGFncmVlbWVudHMuCi0gTWFpbnRhaW5lZCBXZWxjb21lIEhvbWUgQ2VudGVyIGFuZCBtb2RlbCBob21lIHJlYWRpbmVzcy4KLSBFeHBlcmllbmNlIHdpdGggbGVhZCBxdWFsaWZpY2F0aW9uIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBjb25zdWx0YXRpdmUgc2VsbGluZyBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggY3JtIHVzYWdlIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50Lg==",
+    "resumeFileName": "Sasha_Garcia_Resume.txt",
+    "parsedSkills": [
+      "Builder sales experience",
+      "Warranty systems",
+      "Consultative selling",
+      "Lead qualification",
+      "CRM usage",
+      "Mortgage basics",
+      "Real estate license (if not required)",
+      "Mortgage basics understanding"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 8.0,
+    "lastRelevantMonthsAgo": 0,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-12",
+      "overallPercentile": 0.693,
+      "subscales": {
+        "salesDrive": 0.507,
+        "serviceOrientation": 0.529,
+        "problemSolving": 0.62
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_LAT",
+    "silverTags": [
+      "Local market",
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_018",
+    "name": "Parker Allen",
+    "email": "parkerallen@example.com",
+    "location": {
+      "city": "Raleigh",
+      "state": "NC",
+      "milesToWorksite": 31
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-21",
+    "licenses": [],
+    "availability": [
+      "On-site presence",
+      "Weekends",
+      "Evenings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Parker Allen\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Builder sales experience",
+      "Consultative selling",
+      "Lead qualification",
+      "Weekend availability",
+      "Issue triage",
+      "CRM usage",
+      "Mortgage basics",
+      "Real estate license (if not required)",
+      "Mortgage basics understanding"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 3.6,
+    "lastRelevantMonthsAgo": 10,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-22",
+      "overallPercentile": 0.597,
+      "subscales": {
+        "salesDrive": 0.629,
+        "serviceOrientation": 0.534,
+        "problemSolving": 0.604
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_LAT",
+    "silverTags": [
+      "Local market",
+      "Great culture add"
+    ]
+  },
+  {
+    "candId": "SM_019",
+    "name": "Payton Martin",
+    "email": "paytonmartin@example.com",
+    "location": {
+      "city": "Orlando",
+      "state": "FL",
+      "milesToWorksite": 37
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-03",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Early mornings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Payton Martin\n\nExperience Highlights:\n- Led community builds coordinating 39 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": "data:text/plain;base64,UGF5dG9uIE1hcnRpbgoKRXhwZXJpZW5jZSBIaWdobGlnaHRzOgotIExlZCBjb21tdW5pdHkgYnVpbGRzIGNvb3JkaW5hdGluZyAzOSB0cmFkZSBwYXJ0bmVyczsgZW5zdXJlZCBzY2hlZHVsZSBhZGhlcmVuY2UuCi0gSW1wbGVtZW50ZWQgc2FmZXR5IHByb2dyYW0gd2l0aCB6ZXJvIGxvc3QtdGltZSBpbmNpZGVudHM7IG1haW50YWluZWQgY29kZSBjb21wbGlhbmNlLgotIFJldmlld2VkIGJsdWVwcmludHMgYW5kIGNvbmR1Y3RlZCBwcmUtY2xvc2UgaW5zcGVjdGlvbnM7IHJlc29sdmVkIHB1bmNoIGl0ZW1zLgotIE1hbmFnZWQgY29zdCBjb250cm9scyBhbmQgYXBwcm92ZWQgUE9zIGFuZCBjaGFuZ2Ugb3JkZXJzLgotIEV4cGVyaWVuY2Ugd2l0aCB2ZW5kb3IvdHJhZGUgbWFuYWdlbWVudCBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggc2NoZWR1bGUgbWFuYWdlbWVudCBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggc2FmZXR5ICYgY29kZSBjb21wbGlhbmNlIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50Lg==",
+    "resumeFileName": "Payton_Martin_Resume.txt",
+    "parsedSkills": [
+      "Customer communication",
+      "Vendor/trade management",
+      "Safety & code compliance",
+      "Blueprint review",
+      "Punch/warranty coordination",
+      "Procore or Bluebeam",
+      "Cost management",
+      "Inspection management",
+      "Quality control"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 9.6,
+    "lastRelevantMonthsAgo": 5,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-15",
+      "overallPercentile": 0.845,
+      "subscales": {
+        "safety": 0.788,
+        "problemSolving": 0.831,
+        "conscientiousness": 0.723
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_TX_CC",
+    "silverTags": [
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_020",
+    "name": "Morgan Turner",
+    "email": "morganturner@example.com",
+    "location": {
+      "city": "Columbia",
+      "state": "SC",
+      "milesToWorksite": 8
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-13",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Evenings",
+      "On-site presence",
+      "On-call rotation",
+      "Early mornings",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Morgan Turner\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Customer communication & de-escalation",
+      "Procore",
+      "Customer communication",
+      "Documentation & follow-up",
+      "Warranty/service coordination",
+      "Scheduling trades",
+      "Stakeholder updates",
+      "Issue triage",
+      "Lead follow-up",
+      "Basic construction components knowledge"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 7.3,
+    "lastRelevantMonthsAgo": 6,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-13",
+      "overallPercentile": 0.391,
+      "subscales": {
+        "serviceOrientation": 0.34,
+        "conscientiousness": 0.38,
+        "problemSolving": 0.247
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_FL_JAX",
+    "silverTags": [
+      "Strong assessment"
+    ]
+  },
+  {
+    "candId": "SM_021",
+    "name": "Kendall Martin",
+    "email": "kendallmartin@example.com",
+    "location": {
+      "city": "Oklahoma City",
+      "state": "OK",
+      "milesToWorksite": 47
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-29",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "M-F days",
+      "Weekends",
+      "Evenings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Kendall Martin\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": "data:text/plain;base64,S2VuZGFsbCBNYXJ0aW4KCkV4cGVyaWVuY2UgSGlnaGxpZ2h0czoKLSBRdWFsaWZpZWQgbGVhZHMgYW5kIG1hbmFnZWQgQ1JNIHBpcGVsaW5lIGZyb20gZmlyc3QgdmlzaXQgdG8gY2xvc2UuCi0gRXhlY3V0ZWQgY29tbXVuaXR5IG91dHJlYWNoIGFuZCByZWFsdG9yIHBhcnRuZXJzaGlwcyB0byBzZWxmLWdlbmVyYXRlIGxlYWRzLgotIEd1aWRlZCBidXllcnMgdGhyb3VnaCBtb3J0Z2FnZSBwcmUtcXVhbGlmaWNhdGlvbiBhbmQgcHVyY2hhc2UgYWdyZWVtZW50cy4KLSBNYWludGFpbmVkIFdlbGNvbWUgSG9tZSBDZW50ZXIgYW5kIG1vZGVsIGhvbWUgcmVhZGluZXNzLgotIEV4cGVyaWVuY2Ugd2l0aCBsZWFkIHF1YWxpZmljYXRpb24gaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIGNvbnN1bHRhdGl2ZSBzZWxsaW5nIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBjcm0gdXNhZ2UgaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQu",
+    "resumeFileName": "Kendall_Martin_Resume.txt",
+    "parsedSkills": [
+      "Consultative selling",
+      "Lead qualification",
+      "Customer communication",
+      "Weekend availability",
+      "Stakeholder updates",
+      "Inspection scheduling",
+      "CRM usage",
+      "Mortgage basics understanding",
+      "CRM"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 7.9,
+    "lastRelevantMonthsAgo": 8,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-12",
+      "overallPercentile": 0.808,
+      "subscales": {
+        "salesDrive": 0.803,
+        "serviceOrientation": 0.671,
+        "problemSolving": 0.733
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_SAC",
+    "silverTags": [
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_022",
+    "name": "Elliot Clark",
+    "email": "elliotclark@example.com",
+    "location": {
+      "city": "Orlando",
+      "state": "FL",
+      "milesToWorksite": 66
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-26",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Early mornings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Elliot Clark\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": "data:text/plain;base64,RWxsaW90IENsYXJrCgpFeHBlcmllbmNlIEhpZ2hsaWdodHM6Ci0gRGlhZ25vc2VkIGhvbWVvd25lciBpc3N1ZXM7IHNjaGVkdWxlZCB0cmFkZSBwYXJ0bmVycyB0byBjb21wbGV0ZSB3YXJyYW50eSB3b3JrLgotIE1haW50YWluZWQgZGV0YWlsZWQgc2VydmljZSBsb2dzIGFuZCBkZWxpdmVyZWQgcHJvYWN0aXZlIHVwZGF0ZXMuCi0gRGUtZXNjYWxhdGVkIGNvbXBsZXggc2l0dWF0aW9ucyB0byBwcm90ZWN0IE5QUyBhbmQgc2F0aXNmYWN0aW9uLgotIEV2YWx1YXRlZCBwYXJ0bmVyIHBlcmZvcm1hbmNlIGFuZCBwcm92aWRlZCBmZWVkYmFjayB0byBtYW5hZ2VtZW50LgotIEV4cGVyaWVuY2Ugd2l0aCB3YXJyYW50eS9zZXJ2aWNlIGNvb3JkaW5hdGlvbiBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggY3VzdG9tZXIgY29tbXVuaWNhdGlvbiAmIGRlLWVzY2FsYXRpb24gaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIHNjaGVkdWxpbmcgdHJhZGVzIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50Lg==",
+    "resumeFileName": "Elliot_Clark_Resume.txt",
+    "parsedSkills": [
+      "Customer communication & de-escalation",
+      "Warranty systems experience",
+      "Customer communication",
+      "Documentation & follow-up",
+      "Scheduling trades",
+      "Lead follow-up",
+      "Mortgage basics",
+      "CRM",
+      "Basic construction components knowledge"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 10.5,
+    "lastRelevantMonthsAgo": 3,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-20",
+      "overallPercentile": 0.826,
+      "subscales": {
+        "serviceOrientation": 0.714,
+        "conscientiousness": 0.66,
+        "problemSolving": 0.741
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_GA_PER",
+    "silverTags": [
+      "Great culture add"
+    ]
+  },
+  {
+    "candId": "SM_023",
+    "name": "Micah Jones",
+    "email": "micahjones@example.com",
+    "location": {
+      "city": "Raleigh",
+      "state": "NC",
+      "milesToWorksite": 58
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-13",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Early mornings",
+      "Weekends"
+    ],
+    "desiredComp": null,
+    "resumeText": "Micah Jones\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": "data:text/plain;base64,TWljYWggSm9uZXMKCkV4cGVyaWVuY2UgSGlnaGxpZ2h0czoKLSBRdWFsaWZpZWQgbGVhZHMgYW5kIG1hbmFnZWQgQ1JNIHBpcGVsaW5lIGZyb20gZmlyc3QgdmlzaXQgdG8gY2xvc2UuCi0gRXhlY3V0ZWQgY29tbXVuaXR5IG91dHJlYWNoIGFuZCByZWFsdG9yIHBhcnRuZXJzaGlwcyB0byBzZWxmLWdlbmVyYXRlIGxlYWRzLgotIEd1aWRlZCBidXllcnMgdGhyb3VnaCBtb3J0Z2FnZSBwcmUtcXVhbGlmaWNhdGlvbiBhbmQgcHVyY2hhc2UgYWdyZWVtZW50cy4KLSBNYWludGFpbmVkIFdlbGNvbWUgSG9tZSBDZW50ZXIgYW5kIG1vZGVsIGhvbWUgcmVhZGluZXNzLgotIEV4cGVyaWVuY2Ugd2l0aCBsZWFkIHF1YWxpZmljYXRpb24gaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIGNvbnN1bHRhdGl2ZSBzZWxsaW5nIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBjcm0gdXNhZ2UgaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQu",
+    "resumeFileName": "Micah_Jones_Resume.txt",
+    "parsedSkills": [
+      "Builder sales experience",
+      "Procore",
+      "Consultative selling",
+      "Lead qualification",
+      "Trade scheduling",
+      "Weekend availability",
+      "Issue triage",
+      "CRM usage",
+      "Mortgage basics understanding",
+      "Safety audits"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 10.7,
+    "lastRelevantMonthsAgo": 0,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-13",
+      "overallPercentile": 0.756,
+      "subscales": {
+        "salesDrive": 0.751,
+        "serviceOrientation": 0.625,
+        "problemSolving": 0.723
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_SAC",
+    "silverTags": [
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_024",
+    "name": "Kendall White",
+    "email": "kendallwhite@example.com",
+    "location": {
+      "city": "Colorado Springs",
+      "state": "CO",
+      "milesToWorksite": 36
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-06",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "M-F days",
+      "Early mornings",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Kendall White\n\nExperience Highlights:\n- Led community builds coordinating 31 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Blueprint/plan reading",
+      "Warranty systems",
+      "Schedule management",
+      "Trade scheduling",
+      "Punch/warranty coordination",
+      "Inspection management",
+      "Mortgage basics",
+      "Vendor management"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 3.6,
+    "lastRelevantMonthsAgo": 6,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-03",
+      "overallPercentile": 0.883,
+      "subscales": {
+        "safety": 0.893,
+        "problemSolving": 0.87,
+        "conscientiousness": 0.839
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_TX_SAT",
+    "silverTags": [
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_025",
+    "name": "Elliot Thompson",
+    "email": "elliotthompson@example.com",
+    "location": {
+      "city": "Stockton",
+      "state": "CA",
+      "milesToWorksite": 60
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-09",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Evenings",
+      "On-site presence",
+      "M-F days",
+      "Early mornings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Elliot Thompson\n\nExperience Highlights:\n- Led community builds coordinating 27 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": "data:text/plain;base64,RWxsaW90IFRob21wc29uCgpFeHBlcmllbmNlIEhpZ2hsaWdodHM6Ci0gTGVkIGNvbW11bml0eSBidWlsZHMgY29vcmRpbmF0aW5nIDI3IHRyYWRlIHBhcnRuZXJzOyBlbnN1cmVkIHNjaGVkdWxlIGFkaGVyZW5jZS4KLSBJbXBsZW1lbnRlZCBzYWZldHkgcHJvZ3JhbSB3aXRoIHplcm8gbG9zdC10aW1lIGluY2lkZW50czsgbWFpbnRhaW5lZCBjb2RlIGNvbXBsaWFuY2UuCi0gUmV2aWV3ZWQgYmx1ZXByaW50cyBhbmQgY29uZHVjdGVkIHByZS1jbG9zZSBpbnNwZWN0aW9uczsgcmVzb2x2ZWQgcHVuY2ggaXRlbXMuCi0gTWFuYWdlZCBjb3N0IGNvbnRyb2xzIGFuZCBhcHByb3ZlZCBQT3MgYW5kIGNoYW5nZSBvcmRlcnMuCi0gRXhwZXJpZW5jZSB3aXRoIHZlbmRvci90cmFkZSBtYW5hZ2VtZW50IGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBzY2hlZHVsZSBtYW5hZ2VtZW50IGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBzYWZldHkgJiBjb2RlIGNvbXBsaWFuY2UgaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQu",
+    "resumeFileName": "Elliot_Thompson_Resume.txt",
+    "parsedSkills": [
+      "Blueprint/plan reading",
+      "Warranty systems",
+      "Customer communication",
+      "Vendor/trade management",
+      "Safety & code compliance",
+      "Stakeholder updates",
+      "Inspection management",
+      "Quality control",
+      "CRM"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 6.6,
+    "lastRelevantMonthsAgo": 15,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-14",
+      "overallPercentile": 0.389,
+      "subscales": {
+        "safety": 0.215,
+        "problemSolving": 0.269,
+        "conscientiousness": 0.322
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_TX_SAT",
+    "silverTags": [
+      "Great culture add"
+    ]
+  },
+  {
+    "candId": "SM_026",
+    "name": "Reese Flores",
+    "email": "reeseflores@example.com",
+    "location": {
+      "city": "Boise",
+      "state": "ID",
+      "milesToWorksite": 61
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-17",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Early mornings",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Reese Flores\n\nExperience Highlights:\n- Led community builds coordinating 47 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Blueprint/plan reading",
+      "Schedule management",
+      "Vendor/trade management",
+      "Schedule creation",
+      "Punch/warranty coordination",
+      "Issue triage",
+      "Cost management",
+      "Inspection management",
+      "Lead follow-up",
+      "Vendor management",
+      "Inspection scheduling"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 5.3,
+    "lastRelevantMonthsAgo": 7,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-09",
+      "overallPercentile": 0.696,
+      "subscales": {
+        "safety": 0.726,
+        "problemSolving": 0.597,
+        "conscientiousness": 0.782
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_AZ_PHX",
+    "silverTags": [
+      "Local market",
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_027",
+    "name": "Cameron Mitchell",
+    "email": "cameronmitchell@example.com",
+    "location": {
+      "city": "Birmingham",
+      "state": "AL",
+      "milesToWorksite": 39
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-14",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Weekends",
+      "Evenings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Cameron Mitchell\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": "data:text/plain;base64,Q2FtZXJvbiBNaXRjaGVsbAoKRXhwZXJpZW5jZSBIaWdobGlnaHRzOgotIFF1YWxpZmllZCBsZWFkcyBhbmQgbWFuYWdlZCBDUk0gcGlwZWxpbmUgZnJvbSBmaXJzdCB2aXNpdCB0byBjbG9zZS4KLSBFeGVjdXRlZCBjb21tdW5pdHkgb3V0cmVhY2ggYW5kIHJlYWx0b3IgcGFydG5lcnNoaXBzIHRvIHNlbGYtZ2VuZXJhdGUgbGVhZHMuCi0gR3VpZGVkIGJ1eWVycyB0aHJvdWdoIG1vcnRnYWdlIHByZS1xdWFsaWZpY2F0aW9uIGFuZCBwdXJjaGFzZSBhZ3JlZW1lbnRzLgotIE1haW50YWluZWQgV2VsY29tZSBIb21lIENlbnRlciBhbmQgbW9kZWwgaG9tZSByZWFkaW5lc3MuCi0gRXhwZXJpZW5jZSB3aXRoIGxlYWQgcXVhbGlmaWNhdGlvbiBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggY29uc3VsdGF0aXZlIHNlbGxpbmcgaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIGNybSB1c2FnZSBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4=",
+    "resumeFileName": "Cameron_Mitchell_Resume.txt",
+    "parsedSkills": [
+      "Builder sales experience",
+      "Consultative selling",
+      "Lead qualification",
+      "Weekend availability",
+      "Stakeholder updates",
+      "CRM usage",
+      "Real estate license (if not required)",
+      "Mortgage basics understanding",
+      "CRM"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 10.8,
+    "lastRelevantMonthsAgo": 9,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-12",
+      "overallPercentile": 0.404,
+      "subscales": {
+        "salesDrive": 0.3,
+        "serviceOrientation": 0.29,
+        "problemSolving": 0.395
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_LAT",
+    "silverTags": [
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_028",
+    "name": "Adrian Turner",
+    "email": "adrianturner@example.com",
+    "location": {
+      "city": "Stockton",
+      "state": "CA",
+      "milesToWorksite": 36
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-21",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Weekends",
+      "Evenings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Adrian Turner\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Consultative selling",
+      "Lead qualification",
+      "Procore",
+      "Trade scheduling",
+      "Weekend availability",
+      "CRM usage",
+      "Lead follow-up",
+      "Vendor management",
+      "Mortgage basics understanding",
+      "Quality control"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 5.3,
+    "lastRelevantMonthsAgo": 1,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-23",
+      "overallPercentile": 0.412,
+      "subscales": {
+        "salesDrive": 0.412,
+        "serviceOrientation": 0.408,
+        "problemSolving": 0.366
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_SAC",
+    "silverTags": [
+      "Strong assessment"
+    ]
+  },
+  {
+    "candId": "SM_029",
+    "name": "Taylor Martinez",
+    "email": "taylormartinez@example.com",
+    "location": {
+      "city": "Austin",
+      "state": "TX",
+      "milesToWorksite": 24
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-06",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Weekends",
+      "Evenings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Taylor Martinez\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": "data:text/plain;base64,VGF5bG9yIE1hcnRpbmV6CgpFeHBlcmllbmNlIEhpZ2hsaWdodHM6Ci0gUXVhbGlmaWVkIGxlYWRzIGFuZCBtYW5hZ2VkIENSTSBwaXBlbGluZSBmcm9tIGZpcnN0IHZpc2l0IHRvIGNsb3NlLgotIEV4ZWN1dGVkIGNvbW11bml0eSBvdXRyZWFjaCBhbmQgcmVhbHRvciBwYXJ0bmVyc2hpcHMgdG8gc2VsZi1nZW5lcmF0ZSBsZWFkcy4KLSBHdWlkZWQgYnV5ZXJzIHRocm91Z2ggbW9ydGdhZ2UgcHJlLXF1YWxpZmljYXRpb24gYW5kIHB1cmNoYXNlIGFncmVlbWVudHMuCi0gTWFpbnRhaW5lZCBXZWxjb21lIEhvbWUgQ2VudGVyIGFuZCBtb2RlbCBob21lIHJlYWRpbmVzcy4KLSBFeHBlcmllbmNlIHdpdGggbGVhZCBxdWFsaWZpY2F0aW9uIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBjb25zdWx0YXRpdmUgc2VsbGluZyBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggY3JtIHVzYWdlIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50Lg==",
+    "resumeFileName": "Taylor_Martinez_Resume.txt",
+    "parsedSkills": [
+      "Builder sales experience",
+      "Vendor management",
+      "Consultative selling",
+      "Trade scheduling",
+      "Weekend availability",
+      "Inspection scheduling",
+      "Issue triage",
+      "Real estate license (if not required)",
+      "Mortgage basics understanding",
+      "Safety audits"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 2.2,
+    "lastRelevantMonthsAgo": 9,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-12",
+      "overallPercentile": 0.586,
+      "subscales": {
+        "salesDrive": 0.639,
+        "serviceOrientation": 0.512,
+        "problemSolving": 0.625
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_SAC",
+    "silverTags": [
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_030",
+    "name": "Sloane White",
+    "email": "sloanewhite@example.com",
+    "location": {
+      "city": "Bakersfield",
+      "state": "CA",
+      "milesToWorksite": 8
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-10",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Evenings",
+      "On-site presence",
+      "Weekends",
+      "On-call rotation",
+      "Early mornings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Sloane White\n\nExperience Highlights:\n- Led community builds coordinating 40 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Blueprint/plan reading",
+      "Schedule management",
+      "Schedule creation",
+      "Vendor/trade management",
+      "Safety & code compliance",
+      "Inspection management",
+      "Mortgage basics",
+      "Quality control"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 8.3,
+    "lastRelevantMonthsAgo": 15,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-09",
+      "overallPercentile": 0.499,
+      "subscales": {
+        "safety": 0.322,
+        "problemSolving": 0.513,
+        "conscientiousness": 0.339
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_AZ_PHX",
+    "silverTags": [
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_031",
+    "name": "Kelly Thomas",
+    "email": "kellythomas@example.com",
+    "location": {
+      "city": "Memphis",
+      "state": "TN",
+      "milesToWorksite": 21
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-05",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Weekends",
+      "Evenings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Kelly Thomas\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Vendor management",
+      "Consultative selling",
+      "Lead qualification",
+      "Bluebeam",
+      "Blueprint review",
+      "Weekend availability",
+      "CRM usage",
+      "Real estate license (if not required)",
+      "Quality control",
+      "CRM"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 2.9,
+    "lastRelevantMonthsAgo": 4,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-29",
+      "overallPercentile": 0.558,
+      "subscales": {
+        "salesDrive": 0.64,
+        "serviceOrientation": 0.57,
+        "problemSolving": 0.644
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_LAT",
+    "silverTags": [
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_032",
+    "name": "Noel Perez",
+    "email": "noelperez@example.com",
+    "location": {
+      "city": "Spokane",
+      "state": "WA",
+      "milesToWorksite": 86
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-14",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Weekends",
+      "Early mornings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Noel Perez\n\nExperience Highlights:\n- Led community builds coordinating 43 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Blueprint/plan reading",
+      "Schedule management",
+      "Vendor/trade management",
+      "Safety & code compliance",
+      "Punch/warranty coordination",
+      "Stakeholder updates",
+      "Inspection management",
+      "Cost management",
+      "Safety audits",
+      "Procore or Bluebeam",
+      "CRM"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 6.4,
+    "lastRelevantMonthsAgo": 11,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-24",
+      "overallPercentile": 0.627,
+      "subscales": {
+        "safety": 0.513,
+        "problemSolving": 0.638,
+        "conscientiousness": 0.482
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_TX_CC",
+    "silverTags": [
+      "Great culture add"
+    ]
+  },
+  {
+    "candId": "SM_033",
+    "name": "Avery Scott",
+    "email": "averyscott@example.com",
+    "location": {
+      "city": "Raleigh",
+      "state": "NC",
+      "milesToWorksite": 52
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-17",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Weekends",
+      "Evenings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Avery Scott\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Builder sales experience",
+      "Lead qualification",
+      "Schedule creation",
+      "Weekend availability",
+      "CRM usage",
+      "Mortgage basics",
+      "Real estate license (if not required)",
+      "Mortgage basics understanding"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 9.7,
+    "lastRelevantMonthsAgo": 13,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-22",
+      "overallPercentile": 0.869,
+      "subscales": {
+        "salesDrive": 0.767,
+        "serviceOrientation": 0.71,
+        "problemSolving": 0.834
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_SAC",
+    "silverTags": [
+      "Runner-up",
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_034",
+    "name": "Jess Davis",
+    "email": "jessdavis@example.com",
+    "location": {
+      "city": "Stockton",
+      "state": "CA",
+      "milesToWorksite": 41
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-29",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Weekends",
+      "Evenings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Jess Davis\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Builder sales experience",
+      "Consultative selling",
+      "Lead qualification",
+      "Trade scheduling",
+      "Weekend availability",
+      "Stakeholder updates",
+      "CRM usage",
+      "Quality control",
+      "CRM"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 6.6,
+    "lastRelevantMonthsAgo": 9,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-11",
+      "overallPercentile": 0.464,
+      "subscales": {
+        "salesDrive": 0.467,
+        "serviceOrientation": 0.412,
+        "problemSolving": 0.482
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_NV_HEN",
+    "silverTags": [
+      "Local market",
+      "Great culture add"
+    ]
+  },
+  {
+    "candId": "SM_035",
+    "name": "Cory Turner",
+    "email": "coryturner@example.com",
+    "location": {
+      "city": "Columbia",
+      "state": "SC",
+      "milesToWorksite": 8
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-10",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "M-F days",
+      "Weekends",
+      "Evenings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Cory Turner\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": "data:text/plain;base64,Q29yeSBUdXJuZXIKCkV4cGVyaWVuY2UgSGlnaGxpZ2h0czoKLSBRdWFsaWZpZWQgbGVhZHMgYW5kIG1hbmFnZWQgQ1JNIHBpcGVsaW5lIGZyb20gZmlyc3QgdmlzaXQgdG8gY2xvc2UuCi0gRXhlY3V0ZWQgY29tbXVuaXR5IG91dHJlYWNoIGFuZCByZWFsdG9yIHBhcnRuZXJzaGlwcyB0byBzZWxmLWdlbmVyYXRlIGxlYWRzLgotIEd1aWRlZCBidXllcnMgdGhyb3VnaCBtb3J0Z2FnZSBwcmUtcXVhbGlmaWNhdGlvbiBhbmQgcHVyY2hhc2UgYWdyZWVtZW50cy4KLSBNYWludGFpbmVkIFdlbGNvbWUgSG9tZSBDZW50ZXIgYW5kIG1vZGVsIGhvbWUgcmVhZGluZXNzLgotIEV4cGVyaWVuY2Ugd2l0aCBsZWFkIHF1YWxpZmljYXRpb24gaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIGNvbnN1bHRhdGl2ZSBzZWxsaW5nIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBjcm0gdXNhZ2UgaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQu",
+    "resumeFileName": "Cory_Turner_Resume.txt",
+    "parsedSkills": [
+      "Consultative selling",
+      "Lead qualification",
+      "Warranty systems",
+      "Weekend availability",
+      "CRM usage",
+      "Lead follow-up",
+      "Mortgage basics understanding"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 7.6,
+    "lastRelevantMonthsAgo": 0,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-10",
+      "overallPercentile": 0.3,
+      "subscales": {
+        "salesDrive": 0.352,
+        "serviceOrientation": 0.215,
+        "problemSolving": 0.247
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_SAC",
+    "silverTags": [
+      "Runner-up",
+      "Great culture add"
+    ]
+  },
+  {
+    "candId": "SM_036",
+    "name": "Kelly Scott",
+    "email": "kellyscott@example.com",
+    "location": {
+      "city": "Tampa",
+      "state": "FL",
+      "milesToWorksite": 68
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-12",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Weekends",
+      "Evenings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Kelly Scott\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": "data:text/plain;base64,S2VsbHkgU2NvdHQKCkV4cGVyaWVuY2UgSGlnaGxpZ2h0czoKLSBEaWFnbm9zZWQgaG9tZW93bmVyIGlzc3Vlczsgc2NoZWR1bGVkIHRyYWRlIHBhcnRuZXJzIHRvIGNvbXBsZXRlIHdhcnJhbnR5IHdvcmsuCi0gTWFpbnRhaW5lZCBkZXRhaWxlZCBzZXJ2aWNlIGxvZ3MgYW5kIGRlbGl2ZXJlZCBwcm9hY3RpdmUgdXBkYXRlcy4KLSBEZS1lc2NhbGF0ZWQgY29tcGxleCBzaXR1YXRpb25zIHRvIHByb3RlY3QgTlBTIGFuZCBzYXRpc2ZhY3Rpb24uCi0gRXZhbHVhdGVkIHBhcnRuZXIgcGVyZm9ybWFuY2UgYW5kIHByb3ZpZGVkIGZlZWRiYWNrIHRvIG1hbmFnZW1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIHdhcnJhbnR5L3NlcnZpY2UgY29vcmRpbmF0aW9uIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBjdXN0b21lciBjb21tdW5pY2F0aW9uICYgZGUtZXNjYWxhdGlvbiBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggc2NoZWR1bGluZyB0cmFkZXMgaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQu",
+    "resumeFileName": "Kelly_Scott_Resume.txt",
+    "parsedSkills": [
+      "Customer communication & de-escalation",
+      "Bluebeam",
+      "Documentation & follow-up",
+      "Warranty/service coordination",
+      "Scheduling trades",
+      "Inspection scheduling",
+      "Basic construction components knowledge"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 6.4,
+    "lastRelevantMonthsAgo": 1,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-02",
+      "overallPercentile": 0.391,
+      "subscales": {
+        "serviceOrientation": 0.432,
+        "conscientiousness": 0.441,
+        "problemSolving": 0.427
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_NV_LV",
+    "silverTags": [
+      "Runner-up",
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_037",
+    "name": "Lane Martin",
+    "email": "lanemartin@example.com",
+    "location": {
+      "city": "Raleigh",
+      "state": "NC",
+      "milesToWorksite": 30
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-18",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Weekends",
+      "Evenings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Lane Martin\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": "data:text/plain;base64,TGFuZSBNYXJ0aW4KCkV4cGVyaWVuY2UgSGlnaGxpZ2h0czoKLSBEaWFnbm9zZWQgaG9tZW93bmVyIGlzc3Vlczsgc2NoZWR1bGVkIHRyYWRlIHBhcnRuZXJzIHRvIGNvbXBsZXRlIHdhcnJhbnR5IHdvcmsuCi0gTWFpbnRhaW5lZCBkZXRhaWxlZCBzZXJ2aWNlIGxvZ3MgYW5kIGRlbGl2ZXJlZCBwcm9hY3RpdmUgdXBkYXRlcy4KLSBEZS1lc2NhbGF0ZWQgY29tcGxleCBzaXR1YXRpb25zIHRvIHByb3RlY3QgTlBTIGFuZCBzYXRpc2ZhY3Rpb24uCi0gRXZhbHVhdGVkIHBhcnRuZXIgcGVyZm9ybWFuY2UgYW5kIHByb3ZpZGVkIGZlZWRiYWNrIHRvIG1hbmFnZW1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIHdhcnJhbnR5L3NlcnZpY2UgY29vcmRpbmF0aW9uIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBjdXN0b21lciBjb21tdW5pY2F0aW9uICYgZGUtZXNjYWxhdGlvbiBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggc2NoZWR1bGluZyB0cmFkZXMgaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQu",
+    "resumeFileName": "Lane_Martin_Resume.txt",
+    "parsedSkills": [
+      "Procore",
+      "Warranty systems experience",
+      "Customer communication",
+      "Bluebeam",
+      "Documentation & follow-up",
+      "Issue triage",
+      "Scheduling trades",
+      "Bilingual (job-related)",
+      "Inspection scheduling",
+      "Basic construction components knowledge"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 5.7,
+    "lastRelevantMonthsAgo": 0,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-04",
+      "overallPercentile": 0.719,
+      "subscales": {
+        "serviceOrientation": 0.762,
+        "conscientiousness": 0.667,
+        "problemSolving": 0.78
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_NV_LV",
+    "silverTags": [
+      "Strong assessment",
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_038",
+    "name": "Dakota Adams",
+    "email": "dakotaadams@example.com",
+    "location": {
+      "city": "Charlotte",
+      "state": "NC",
+      "milesToWorksite": 34
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-27",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Evenings",
+      "On-site presence",
+      "Weekends",
+      "M-F days",
+      "Early mornings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Dakota Adams\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Builder sales experience",
+      "Warranty systems",
+      "Consultative selling",
+      "Lead qualification",
+      "Schedule creation",
+      "Blueprint review",
+      "Stakeholder updates",
+      "Real estate license (if not required)",
+      "CRM usage",
+      "Vendor management",
+      "Mortgage basics understanding"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 9.1,
+    "lastRelevantMonthsAgo": 14,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-16",
+      "overallPercentile": 0.919,
+      "subscales": {
+        "salesDrive": 0.906,
+        "serviceOrientation": 0.787,
+        "problemSolving": 0.797
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_LAT",
+    "silverTags": [
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_039",
+    "name": "Sam Jones",
+    "email": "samjones@example.com",
+    "location": {
+      "city": "Memphis",
+      "state": "TN",
+      "milesToWorksite": 66
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-02",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "M-F days",
+      "Early mornings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Sam Jones\n\nExperience Highlights:\n- Led community builds coordinating 39 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Blueprint/plan reading",
+      "Procore",
+      "Schedule management",
+      "Vendor/trade management",
+      "Safety & code compliance",
+      "Blueprint review",
+      "Punch/warranty coordination",
+      "Stakeholder updates",
+      "Issue triage",
+      "Inspection management",
+      "Cost management",
+      "Procore or Bluebeam",
+      "Inspection scheduling"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 5.7,
+    "lastRelevantMonthsAgo": 0,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-11",
+      "overallPercentile": 0.885,
+      "subscales": {
+        "safety": 0.917,
+        "problemSolving": 0.89,
+        "conscientiousness": 0.817
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_TX_SAT",
+    "silverTags": [
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_040",
+    "name": "Emerson Young",
+    "email": "emersonyoung@example.com",
+    "location": {
+      "city": "Colorado Springs",
+      "state": "CO",
+      "milesToWorksite": 19
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-28",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Weekends",
+      "Evenings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Emerson Young\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": "data:text/plain;base64,RW1lcnNvbiBZb3VuZwoKRXhwZXJpZW5jZSBIaWdobGlnaHRzOgotIFF1YWxpZmllZCBsZWFkcyBhbmQgbWFuYWdlZCBDUk0gcGlwZWxpbmUgZnJvbSBmaXJzdCB2aXNpdCB0byBjbG9zZS4KLSBFeGVjdXRlZCBjb21tdW5pdHkgb3V0cmVhY2ggYW5kIHJlYWx0b3IgcGFydG5lcnNoaXBzIHRvIHNlbGYtZ2VuZXJhdGUgbGVhZHMuCi0gR3VpZGVkIGJ1eWVycyB0aHJvdWdoIG1vcnRnYWdlIHByZS1xdWFsaWZpY2F0aW9uIGFuZCBwdXJjaGFzZSBhZ3JlZW1lbnRzLgotIE1haW50YWluZWQgV2VsY29tZSBIb21lIENlbnRlciBhbmQgbW9kZWwgaG9tZSByZWFkaW5lc3MuCi0gRXhwZXJpZW5jZSB3aXRoIGxlYWQgcXVhbGlmaWNhdGlvbiBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggY29uc3VsdGF0aXZlIHNlbGxpbmcgaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIGNybSB1c2FnZSBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4=",
+    "resumeFileName": "Emerson_Young_Resume.txt",
+    "parsedSkills": [
+      "Customer communication",
+      "Weekend availability",
+      "Issue triage",
+      "CRM usage",
+      "Mortgage basics understanding",
+      "Quality control"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 4.9,
+    "lastRelevantMonthsAgo": 18,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-04",
+      "overallPercentile": 0.508,
+      "subscales": {
+        "salesDrive": 0.509,
+        "serviceOrientation": 0.582,
+        "problemSolving": 0.415
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_SAC",
+    "silverTags": [
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_041",
+    "name": "Toby Harris",
+    "email": "tobyharris@example.com",
+    "location": {
+      "city": "Savannah",
+      "state": "GA",
+      "milesToWorksite": 88
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-09",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Weekends",
+      "Evenings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Toby Harris\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": "data:text/plain;base64,VG9ieSBIYXJyaXMKCkV4cGVyaWVuY2UgSGlnaGxpZ2h0czoKLSBRdWFsaWZpZWQgbGVhZHMgYW5kIG1hbmFnZWQgQ1JNIHBpcGVsaW5lIGZyb20gZmlyc3QgdmlzaXQgdG8gY2xvc2UuCi0gRXhlY3V0ZWQgY29tbXVuaXR5IG91dHJlYWNoIGFuZCByZWFsdG9yIHBhcnRuZXJzaGlwcyB0byBzZWxmLWdlbmVyYXRlIGxlYWRzLgotIEd1aWRlZCBidXllcnMgdGhyb3VnaCBtb3J0Z2FnZSBwcmUtcXVhbGlmaWNhdGlvbiBhbmQgcHVyY2hhc2UgYWdyZWVtZW50cy4KLSBNYWludGFpbmVkIFdlbGNvbWUgSG9tZSBDZW50ZXIgYW5kIG1vZGVsIGhvbWUgcmVhZGluZXNzLgotIEV4cGVyaWVuY2Ugd2l0aCBsZWFkIHF1YWxpZmljYXRpb24gaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIGNvbnN1bHRhdGl2ZSBzZWxsaW5nIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBjcm0gdXNhZ2UgaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQu",
+    "resumeFileName": "Toby_Harris_Resume.txt",
+    "parsedSkills": [
+      "Builder sales experience",
+      "Weekend availability",
+      "Real estate license (if not required)",
+      "Vendor management",
+      "Mortgage basics understanding",
+      "Quality control"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 6.6,
+    "lastRelevantMonthsAgo": 16,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-10",
+      "overallPercentile": 0.506,
+      "subscales": {
+        "salesDrive": 0.367,
+        "serviceOrientation": 0.389,
+        "problemSolving": 0.425
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_NV_HEN",
+    "silverTags": [
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_042",
+    "name": "Finley Green",
+    "email": "finleygreen@example.com",
+    "location": {
+      "city": "Omaha",
+      "state": "NE",
+      "milesToWorksite": 57
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-27",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Early mornings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Finley Green\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": "data:text/plain;base64,RmlubGV5IEdyZWVuCgpFeHBlcmllbmNlIEhpZ2hsaWdodHM6Ci0gRGlhZ25vc2VkIGhvbWVvd25lciBpc3N1ZXM7IHNjaGVkdWxlZCB0cmFkZSBwYXJ0bmVycyB0byBjb21wbGV0ZSB3YXJyYW50eSB3b3JrLgotIE1haW50YWluZWQgZGV0YWlsZWQgc2VydmljZSBsb2dzIGFuZCBkZWxpdmVyZWQgcHJvYWN0aXZlIHVwZGF0ZXMuCi0gRGUtZXNjYWxhdGVkIGNvbXBsZXggc2l0dWF0aW9ucyB0byBwcm90ZWN0IE5QUyBhbmQgc2F0aXNmYWN0aW9uLgotIEV2YWx1YXRlZCBwYXJ0bmVyIHBlcmZvcm1hbmNlIGFuZCBwcm92aWRlZCBmZWVkYmFjayB0byBtYW5hZ2VtZW50LgotIEV4cGVyaWVuY2Ugd2l0aCB3YXJyYW50eS9zZXJ2aWNlIGNvb3JkaW5hdGlvbiBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggY3VzdG9tZXIgY29tbXVuaWNhdGlvbiAmIGRlLWVzY2FsYXRpb24gaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIHNjaGVkdWxpbmcgdHJhZGVzIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50Lg==",
+    "resumeFileName": "Finley_Green_Resume.txt",
+    "parsedSkills": [
+      "Blueprint review",
+      "Warranty/service coordination",
+      "Stakeholder updates",
+      "Bilingual (job-related)",
+      "Safety audits"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 7.1,
+    "lastRelevantMonthsAgo": 10,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-05",
+      "overallPercentile": 0.717,
+      "subscales": {
+        "serviceOrientation": 0.688,
+        "conscientiousness": 0.8,
+        "problemSolving": 0.783
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_GA_PER",
+    "silverTags": [
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_043",
+    "name": "Blake Mitchell",
+    "email": "blakemitchell@example.com",
+    "location": {
+      "city": "Orlando",
+      "state": "FL",
+      "milesToWorksite": 69
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-22",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Early mornings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Blake Mitchell\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": "data:text/plain;base64,Qmxha2UgTWl0Y2hlbGwKCkV4cGVyaWVuY2UgSGlnaGxpZ2h0czoKLSBEaWFnbm9zZWQgaG9tZW93bmVyIGlzc3Vlczsgc2NoZWR1bGVkIHRyYWRlIHBhcnRuZXJzIHRvIGNvbXBsZXRlIHdhcnJhbnR5IHdvcmsuCi0gTWFpbnRhaW5lZCBkZXRhaWxlZCBzZXJ2aWNlIGxvZ3MgYW5kIGRlbGl2ZXJlZCBwcm9hY3RpdmUgdXBkYXRlcy4KLSBEZS1lc2NhbGF0ZWQgY29tcGxleCBzaXR1YXRpb25zIHRvIHByb3RlY3QgTlBTIGFuZCBzYXRpc2ZhY3Rpb24uCi0gRXZhbHVhdGVkIHBhcnRuZXIgcGVyZm9ybWFuY2UgYW5kIHByb3ZpZGVkIGZlZWRiYWNrIHRvIG1hbmFnZW1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIHdhcnJhbnR5L3NlcnZpY2UgY29vcmRpbmF0aW9uIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBjdXN0b21lciBjb21tdW5pY2F0aW9uICYgZGUtZXNjYWxhdGlvbiBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggc2NoZWR1bGluZyB0cmFkZXMgaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQu",
+    "resumeFileName": "Blake_Mitchell_Resume.txt",
+    "parsedSkills": [
+      "Customer communication",
+      "Bluebeam",
+      "Schedule creation",
+      "Warranty/service coordination",
+      "Issue triage",
+      "Lead follow-up",
+      "Basic construction components knowledge"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 4.6,
+    "lastRelevantMonthsAgo": 10,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-04",
+      "overallPercentile": 0.336,
+      "subscales": {
+        "serviceOrientation": 0.244,
+        "conscientiousness": 0.373,
+        "problemSolving": 0.338
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_GA_PER",
+    "silverTags": [
+      "Strong assessment",
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_044",
+    "name": "Arden Allen",
+    "email": "ardenallen@example.com",
+    "location": {
+      "city": "Columbia",
+      "state": "SC",
+      "milesToWorksite": 41
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-03",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Weekends",
+      "Evenings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Arden Allen\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Customer communication & de-escalation",
+      "Warranty systems experience",
+      "Blueprint review",
+      "Documentation & follow-up",
+      "Warranty/service coordination",
+      "Scheduling trades",
+      "Issue triage",
+      "Inspection scheduling",
+      "Lead follow-up",
+      "CRM",
+      "Basic construction components knowledge"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 7.1,
+    "lastRelevantMonthsAgo": 5,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-04",
+      "overallPercentile": 0.743,
+      "subscales": {
+        "serviceOrientation": 0.624,
+        "conscientiousness": 0.629,
+        "problemSolving": 0.549
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_GA_PER",
+    "silverTags": [
+      "Great culture add"
+    ]
+  },
+  {
+    "candId": "SM_045",
+    "name": "Noel Perez",
+    "email": "noelperez@example.com",
+    "location": {
+      "city": "Orlando",
+      "state": "FL",
+      "milesToWorksite": 62
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-15",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Weekends",
+      "Evenings",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Noel Perez\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": "data:text/plain;base64,Tm9lbCBQZXJlegoKRXhwZXJpZW5jZSBIaWdobGlnaHRzOgotIFF1YWxpZmllZCBsZWFkcyBhbmQgbWFuYWdlZCBDUk0gcGlwZWxpbmUgZnJvbSBmaXJzdCB2aXNpdCB0byBjbG9zZS4KLSBFeGVjdXRlZCBjb21tdW5pdHkgb3V0cmVhY2ggYW5kIHJlYWx0b3IgcGFydG5lcnNoaXBzIHRvIHNlbGYtZ2VuZXJhdGUgbGVhZHMuCi0gR3VpZGVkIGJ1eWVycyB0aHJvdWdoIG1vcnRnYWdlIHByZS1xdWFsaWZpY2F0aW9uIGFuZCBwdXJjaGFzZSBhZ3JlZW1lbnRzLgotIE1haW50YWluZWQgV2VsY29tZSBIb21lIENlbnRlciBhbmQgbW9kZWwgaG9tZSByZWFkaW5lc3MuCi0gRXhwZXJpZW5jZSB3aXRoIGxlYWQgcXVhbGlmaWNhdGlvbiBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggY29uc3VsdGF0aXZlIHNlbGxpbmcgaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIGNybSB1c2FnZSBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4=",
+    "resumeFileName": "Noel_Perez_Resume.txt",
+    "parsedSkills": [
+      "Builder sales experience",
+      "Consultative selling",
+      "Lead qualification",
+      "CRM",
+      "Weekend availability",
+      "CRM usage",
+      "Lead follow-up",
+      "Mortgage basics understanding",
+      "Inspection scheduling"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 10.4,
+    "lastRelevantMonthsAgo": 1,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-21",
+      "overallPercentile": 0.935,
+      "subscales": {
+        "salesDrive": 0.754,
+        "serviceOrientation": 0.849,
+        "problemSolving": 0.819
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_SAC",
+    "silverTags": [
+      "Great culture add",
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_046",
+    "name": "Sydney Nguyen",
+    "email": "sydneynguyen@example.com",
+    "location": {
+      "city": "Salt Lake City",
+      "state": "UT",
+      "milesToWorksite": 23
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-04",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Weekends",
+      "Evenings",
+      "On-call rotation",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Sydney Nguyen\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Builder sales experience",
+      "Consultative selling",
+      "Lead qualification",
+      "Schedule creation",
+      "Trade scheduling",
+      "Weekend availability",
+      "Stakeholder updates",
+      "CRM usage",
+      "Real estate license (if not required)"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 8.5,
+    "lastRelevantMonthsAgo": 3,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-05",
+      "overallPercentile": 0.54,
+      "subscales": {
+        "salesDrive": 0.489,
+        "serviceOrientation": 0.421,
+        "problemSolving": 0.366
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_SAC",
+    "silverTags": [
+      "Strong assessment"
+    ]
+  },
+  {
+    "candId": "SM_047",
+    "name": "Shannon Moore",
+    "email": "shannonmoore@example.com",
+    "location": {
+      "city": "Stockton",
+      "state": "CA",
+      "milesToWorksite": 61
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-03",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "M-F days",
+      "Early mornings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Shannon Moore\n\nExperience Highlights:\n- Led community builds coordinating 20 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": "data:text/plain;base64,U2hhbm5vbiBNb29yZQoKRXhwZXJpZW5jZSBIaWdobGlnaHRzOgotIExlZCBjb21tdW5pdHkgYnVpbGRzIGNvb3JkaW5hdGluZyAyMCB0cmFkZSBwYXJ0bmVyczsgZW5zdXJlZCBzY2hlZHVsZSBhZGhlcmVuY2UuCi0gSW1wbGVtZW50ZWQgc2FmZXR5IHByb2dyYW0gd2l0aCB6ZXJvIGxvc3QtdGltZSBpbmNpZGVudHM7IG1haW50YWluZWQgY29kZSBjb21wbGlhbmNlLgotIFJldmlld2VkIGJsdWVwcmludHMgYW5kIGNvbmR1Y3RlZCBwcmUtY2xvc2UgaW5zcGVjdGlvbnM7IHJlc29sdmVkIHB1bmNoIGl0ZW1zLgotIE1hbmFnZWQgY29zdCBjb250cm9scyBhbmQgYXBwcm92ZWQgUE9zIGFuZCBjaGFuZ2Ugb3JkZXJzLgotIEV4cGVyaWVuY2Ugd2l0aCB2ZW5kb3IvdHJhZGUgbWFuYWdlbWVudCBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggc2NoZWR1bGUgbWFuYWdlbWVudCBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggc2FmZXR5ICYgY29kZSBjb21wbGlhbmNlIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50Lg==",
+    "resumeFileName": "Shannon_Moore_Resume.txt",
+    "parsedSkills": [
+      "Blueprint/plan reading",
+      "Schedule management",
+      "Vendor/trade management",
+      "Safety & code compliance",
+      "Trade scheduling",
+      "Punch/warranty coordination",
+      "Inspection management",
+      "Cost management",
+      "Vendor management",
+      "Quality control"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 5.7,
+    "lastRelevantMonthsAgo": 6,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-05",
+      "overallPercentile": 0.847,
+      "subscales": {
+        "safety": 0.835,
+        "problemSolving": 0.843,
+        "conscientiousness": 0.891
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_TX_SAT",
+    "silverTags": [
+      "Great culture add",
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_048",
+    "name": "Sloane Taylor",
+    "email": "sloanetaylor@example.com",
+    "location": {
+      "city": "San Jose",
+      "state": "CA",
+      "milesToWorksite": 14
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-21",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Evenings",
+      "On-site presence"
+    ],
+    "desiredComp": null,
+    "resumeText": "Sloane Taylor\n\nExperience Highlights:\n- Led community builds coordinating 50 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": "data:text/plain;base64,U2xvYW5lIFRheWxvcgoKRXhwZXJpZW5jZSBIaWdobGlnaHRzOgotIExlZCBjb21tdW5pdHkgYnVpbGRzIGNvb3JkaW5hdGluZyA1MCB0cmFkZSBwYXJ0bmVyczsgZW5zdXJlZCBzY2hlZHVsZSBhZGhlcmVuY2UuCi0gSW1wbGVtZW50ZWQgc2FmZXR5IHByb2dyYW0gd2l0aCB6ZXJvIGxvc3QtdGltZSBpbmNpZGVudHM7IG1haW50YWluZWQgY29kZSBjb21wbGlhbmNlLgotIFJldmlld2VkIGJsdWVwcmludHMgYW5kIGNvbmR1Y3RlZCBwcmUtY2xvc2UgaW5zcGVjdGlvbnM7IHJlc29sdmVkIHB1bmNoIGl0ZW1zLgotIE1hbmFnZWQgY29zdCBjb250cm9scyBhbmQgYXBwcm92ZWQgUE9zIGFuZCBjaGFuZ2Ugb3JkZXJzLgotIEV4cGVyaWVuY2Ugd2l0aCB2ZW5kb3IvdHJhZGUgbWFuYWdlbWVudCBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggc2NoZWR1bGUgbWFuYWdlbWVudCBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggc2FmZXR5ICYgY29kZSBjb21wbGlhbmNlIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50Lg==",
+    "resumeFileName": "Sloane_Taylor_Resume.txt",
+    "parsedSkills": [
+      "Blueprint/plan reading",
+      "Schedule management",
+      "Customer communication",
+      "Vendor/trade management",
+      "Safety & code compliance",
+      "Trade scheduling",
+      "Punch/warranty coordination",
+      "Stakeholder updates",
+      "Blueprint review",
+      "Inspection management",
+      "Cost management",
+      "Lead follow-up",
+      "Procore or Bluebeam"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 8.7,
+    "lastRelevantMonthsAgo": 16,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-27",
+      "overallPercentile": 0.545,
+      "subscales": {
+        "safety": 0.514,
+        "problemSolving": 0.633,
+        "conscientiousness": 0.49
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_TX_SAT",
+    "silverTags": [
+      "Strong assessment"
+    ]
+  },
+  {
+    "candId": "SM_049",
+    "name": "Lane Lewis",
+    "email": "lanelewis@example.com",
+    "location": {
+      "city": "Reno",
+      "state": "NV",
+      "milesToWorksite": 20
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-29",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Weekends",
+      "Evenings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Lane Lewis\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": "data:text/plain;base64,TGFuZSBMZXdpcwoKRXhwZXJpZW5jZSBIaWdobGlnaHRzOgotIFF1YWxpZmllZCBsZWFkcyBhbmQgbWFuYWdlZCBDUk0gcGlwZWxpbmUgZnJvbSBmaXJzdCB2aXNpdCB0byBjbG9zZS4KLSBFeGVjdXRlZCBjb21tdW5pdHkgb3V0cmVhY2ggYW5kIHJlYWx0b3IgcGFydG5lcnNoaXBzIHRvIHNlbGYtZ2VuZXJhdGUgbGVhZHMuCi0gR3VpZGVkIGJ1eWVycyB0aHJvdWdoIG1vcnRnYWdlIHByZS1xdWFsaWZpY2F0aW9uIGFuZCBwdXJjaGFzZSBhZ3JlZW1lbnRzLgotIE1haW50YWluZWQgV2VsY29tZSBIb21lIENlbnRlciBhbmQgbW9kZWwgaG9tZSByZWFkaW5lc3MuCi0gRXhwZXJpZW5jZSB3aXRoIGxlYWQgcXVhbGlmaWNhdGlvbiBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggY29uc3VsdGF0aXZlIHNlbGxpbmcgaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIGNybSB1c2FnZSBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4=",
+    "resumeFileName": "Lane_Lewis_Resume.txt",
+    "parsedSkills": [
+      "Builder sales experience",
+      "Mortgage basics understanding",
+      "Warranty systems",
+      "Lead qualification",
+      "Consultative selling",
+      "Issue triage",
+      "Real estate license (if not required)",
+      "Vendor management",
+      "Safety audits",
+      "CRM"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 8.6,
+    "lastRelevantMonthsAgo": 6,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-16",
+      "overallPercentile": 0.787,
+      "subscales": {
+        "salesDrive": 0.737,
+        "serviceOrientation": 0.712,
+        "problemSolving": 0.754
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_LAT",
+    "silverTags": [
+      "Strong assessment",
+      "Great culture add"
+    ]
+  },
+  {
+    "candId": "SM_050",
+    "name": "Logan Smith",
+    "email": "logansmith@example.com",
+    "location": {
+      "city": "Savannah",
+      "state": "GA",
+      "milesToWorksite": 55
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-17",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Evenings",
+      "Weekends",
+      "M-F days",
+      "Early mornings",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Logan Smith\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Builder sales experience",
+      "Consultative selling",
+      "Lead qualification",
+      "Schedule creation",
+      "Trade scheduling",
+      "Weekend availability",
+      "Issue triage",
+      "CRM usage",
+      "Lead follow-up",
+      "Real estate license (if not required)"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 10.1,
+    "lastRelevantMonthsAgo": 8,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-19",
+      "overallPercentile": 0.919,
+      "subscales": {
+        "salesDrive": 0.862,
+        "serviceOrientation": 0.778,
+        "problemSolving": 0.893
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_CA_SAC",
+    "silverTags": [
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_051",
+    "name": "Kelly Lewis",
+    "email": "kellylewis@example.com",
+    "location": {
+      "city": "Charlotte",
+      "state": "NC",
+      "milesToWorksite": 54
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-24",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "M-F days",
+      "Early mornings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Kelly Lewis\n\nExperience Highlights:\n- Led community builds coordinating 55 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Blueprint/plan reading",
+      "Procore",
+      "Schedule management",
+      "Customer communication",
+      "Vendor/trade management",
+      "Safety & code compliance",
+      "Inspection management",
+      "Cost management",
+      "Lead follow-up",
+      "Safety audits",
+      "Procore or Bluebeam"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 5.3,
+    "lastRelevantMonthsAgo": 18,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-15",
+      "overallPercentile": 0.738,
+      "subscales": {
+        "safety": 0.697,
+        "problemSolving": 0.652,
+        "conscientiousness": 0.816
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_TX_CC",
+    "silverTags": [
+      "Great culture add",
+      "Strong assessment"
+    ]
+  },
+  {
+    "candId": "SM_052",
+    "name": "Blake Martinez",
+    "email": "blakemartinez@example.com",
+    "location": {
+      "city": "Albuquerque",
+      "state": "NM",
+      "milesToWorksite": 61
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-12",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Early mornings",
+      "On-call rotation",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Blake Martinez\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": "data:text/plain;base64,Qmxha2UgTWFydGluZXoKCkV4cGVyaWVuY2UgSGlnaGxpZ2h0czoKLSBEaWFnbm9zZWQgaG9tZW93bmVyIGlzc3Vlczsgc2NoZWR1bGVkIHRyYWRlIHBhcnRuZXJzIHRvIGNvbXBsZXRlIHdhcnJhbnR5IHdvcmsuCi0gTWFpbnRhaW5lZCBkZXRhaWxlZCBzZXJ2aWNlIGxvZ3MgYW5kIGRlbGl2ZXJlZCBwcm9hY3RpdmUgdXBkYXRlcy4KLSBEZS1lc2NhbGF0ZWQgY29tcGxleCBzaXR1YXRpb25zIHRvIHByb3RlY3QgTlBTIGFuZCBzYXRpc2ZhY3Rpb24uCi0gRXZhbHVhdGVkIHBhcnRuZXIgcGVyZm9ybWFuY2UgYW5kIHByb3ZpZGVkIGZlZWRiYWNrIHRvIG1hbmFnZW1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIHdhcnJhbnR5L3NlcnZpY2UgY29vcmRpbmF0aW9uIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBjdXN0b21lciBjb21tdW5pY2F0aW9uICYgZGUtZXNjYWxhdGlvbiBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggc2NoZWR1bGluZyB0cmFkZXMgaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQu",
+    "resumeFileName": "Blake_Martinez_Resume.txt",
+    "parsedSkills": [
+      "Customer communication & de-escalation",
+      "Schedule creation",
+      "Blueprint review",
+      "Documentation & follow-up",
+      "Issue triage",
+      "Scheduling trades",
+      "Stakeholder updates",
+      "Bilingual (job-related)",
+      "Quality control"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 5.3,
+    "lastRelevantMonthsAgo": 8,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-16",
+      "overallPercentile": 0.397,
+      "subscales": {
+        "serviceOrientation": 0.482,
+        "conscientiousness": 0.307,
+        "problemSolving": 0.421
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_GA_PER",
+    "silverTags": [
+      "Strong assessment",
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_053",
+    "name": "Devin White",
+    "email": "devinwhite@example.com",
+    "location": {
+      "city": "Savannah",
+      "state": "GA",
+      "milesToWorksite": 8
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-21",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "M-F days",
+      "Weekends",
+      "Evenings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Devin White\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Consultative selling",
+      "Weekend availability",
+      "Stakeholder updates",
+      "Issue triage",
+      "CRM usage",
+      "Lead follow-up",
+      "Real estate license (if not required)",
+      "Mortgage basics understanding",
+      "Quality control"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 8.5,
+    "lastRelevantMonthsAgo": 15,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-01",
+      "overallPercentile": 0.97,
+      "subscales": {
+        "salesDrive": 0.83,
+        "serviceOrientation": 0.891,
+        "problemSolving": 0.897
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_NV_HEN",
+    "silverTags": [
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_054",
+    "name": "Charlie Jones",
+    "email": "charliejones@example.com",
+    "location": {
+      "city": "Memphis",
+      "state": "TN",
+      "milesToWorksite": 15
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-01",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Evenings",
+      "On-site presence",
+      "Early mornings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Charlie Jones\n\nExperience Highlights:\n- Led community builds coordinating 54 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": "data:text/plain;base64,Q2hhcmxpZSBKb25lcwoKRXhwZXJpZW5jZSBIaWdobGlnaHRzOgotIExlZCBjb21tdW5pdHkgYnVpbGRzIGNvb3JkaW5hdGluZyA1NCB0cmFkZSBwYXJ0bmVyczsgZW5zdXJlZCBzY2hlZHVsZSBhZGhlcmVuY2UuCi0gSW1wbGVtZW50ZWQgc2FmZXR5IHByb2dyYW0gd2l0aCB6ZXJvIGxvc3QtdGltZSBpbmNpZGVudHM7IG1haW50YWluZWQgY29kZSBjb21wbGlhbmNlLgotIFJldmlld2VkIGJsdWVwcmludHMgYW5kIGNvbmR1Y3RlZCBwcmUtY2xvc2UgaW5zcGVjdGlvbnM7IHJlc29sdmVkIHB1bmNoIGl0ZW1zLgotIE1hbmFnZWQgY29zdCBjb250cm9scyBhbmQgYXBwcm92ZWQgUE9zIGFuZCBjaGFuZ2Ugb3JkZXJzLgotIEV4cGVyaWVuY2Ugd2l0aCB2ZW5kb3IvdHJhZGUgbWFuYWdlbWVudCBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggc2NoZWR1bGUgbWFuYWdlbWVudCBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggc2FmZXR5ICYgY29kZSBjb21wbGlhbmNlIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50Lg==",
+    "resumeFileName": "Charlie_Jones_Resume.txt",
+    "parsedSkills": [
+      "Blueprint/plan reading",
+      "Schedule management",
+      "Vendor/trade management",
+      "Safety & code compliance",
+      "Inspection management",
+      "Lead follow-up",
+      "Quality control"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 5.9,
+    "lastRelevantMonthsAgo": 3,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-02",
+      "overallPercentile": 0.3,
+      "subscales": {
+        "safety": 0.219,
+        "problemSolving": 0.335,
+        "conscientiousness": 0.214
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_TX_SAT",
+    "silverTags": [
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_055",
+    "name": "Charlie Brown",
+    "email": "charliebrown@example.com",
+    "location": {
+      "city": "Charlotte",
+      "state": "NC",
+      "milesToWorksite": 53
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-27",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Early mornings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Charlie Brown\n\nExperience Highlights:\n- Led community builds coordinating 50 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Blueprint/plan reading",
+      "Procore",
+      "Schedule management",
+      "Safety & code compliance",
+      "Issue triage",
+      "Cost management",
+      "Procore or Bluebeam"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 10.9,
+    "lastRelevantMonthsAgo": 6,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-14",
+      "overallPercentile": 0.849,
+      "subscales": {
+        "safety": 0.743,
+        "problemSolving": 0.79,
+        "conscientiousness": 0.754
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_TX_CC",
+    "silverTags": [
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_056",
+    "name": "Finley Wilson",
+    "email": "finleywilson@example.com",
+    "location": {
+      "city": "Portland",
+      "state": "OR",
+      "milesToWorksite": 70
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-26",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Early mornings",
+      "On-call rotation",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Finley Wilson\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Customer communication & de-escalation",
+      "Warranty systems",
+      "Warranty systems experience",
+      "Schedule creation",
+      "Documentation & follow-up",
+      "Warranty/service coordination",
+      "Scheduling trades",
+      "Bilingual (job-related)",
+      "Vendor management",
+      "Lead follow-up",
+      "Basic construction components knowledge"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 10.5,
+    "lastRelevantMonthsAgo": 9,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-10",
+      "overallPercentile": 0.464,
+      "subscales": {
+        "serviceOrientation": 0.406,
+        "conscientiousness": 0.428,
+        "problemSolving": 0.409
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_GA_PER",
+    "silverTags": [
+      "Strong assessment"
+    ]
+  },
+  {
+    "candId": "SM_057",
+    "name": "Dakota Allen",
+    "email": "dakotaallen@example.com",
+    "location": {
+      "city": "Denver",
+      "state": "CO",
+      "milesToWorksite": 67
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-22",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Weekends",
+      "Evenings",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Dakota Allen\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Procore",
+      "Consultative selling",
+      "Weekend availability",
+      "CRM usage",
+      "Lead follow-up",
+      "Real estate license (if not required)",
+      "Mortgage basics understanding",
+      "CRM"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 7.7,
+    "lastRelevantMonthsAgo": 3,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-08",
+      "overallPercentile": 0.97,
+      "subscales": {
+        "salesDrive": 0.963,
+        "serviceOrientation": 0.98,
+        "problemSolving": 0.928
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_NV_HEN",
+    "silverTags": [
+      "Great culture add"
+    ]
+  },
+  {
+    "candId": "SM_058",
+    "name": "Rowan Walker",
+    "email": "rowanwalker@example.com",
+    "location": {
+      "city": "Atlanta",
+      "state": "GA",
+      "milesToWorksite": 67
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-22",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Weekends",
+      "Early mornings",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Rowan Walker\n\nExperience Highlights:\n- Led community builds coordinating 57 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Blueprint/plan reading",
+      "Schedule creation",
+      "Safety & code compliance",
+      "Trade scheduling",
+      "Inspection management",
+      "Mortgage basics",
+      "Quality control"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 6.1,
+    "lastRelevantMonthsAgo": 18,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-08",
+      "overallPercentile": 0.813,
+      "subscales": {
+        "safety": 0.726,
+        "problemSolving": 0.908,
+        "conscientiousness": 0.844
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_TX_CC",
+    "silverTags": [
+      "Local market",
+      "Great culture add"
+    ]
+  },
+  {
+    "candId": "SM_059",
+    "name": "Parker Nelson",
+    "email": "parkernelson@example.com",
+    "location": {
+      "city": "Des Moines",
+      "state": "IA",
+      "milesToWorksite": 32
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-16",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "M-F days",
+      "Early mornings",
+      "Weekends"
+    ],
+    "desiredComp": null,
+    "resumeText": "Parker Nelson\n\nExperience Highlights:\n- Led community builds coordinating 56 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Warranty systems",
+      "Schedule management",
+      "Vendor/trade management",
+      "Quality control",
+      "Safety & code compliance",
+      "Punch/warranty coordination",
+      "Inspection management",
+      "Cost management",
+      "Safety audits",
+      "Procore or Bluebeam",
+      "CRM"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 3.4,
+    "lastRelevantMonthsAgo": 2,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-11",
+      "overallPercentile": 0.86,
+      "subscales": {
+        "safety": 0.895,
+        "problemSolving": 0.78,
+        "conscientiousness": 0.794
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_TX_CC",
+    "silverTags": [
+      "Strong assessment",
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_060",
+    "name": "Noel Miller",
+    "email": "noelmiller@example.com",
+    "location": {
+      "city": "Riverside",
+      "state": "CA",
+      "milesToWorksite": 36
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-24",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Evenings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Noel Miller\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Customer communication & de-escalation",
+      "Warranty systems experience",
+      "CRM",
+      "Documentation & follow-up",
+      "Stakeholder updates",
+      "Scheduling trades",
+      "Bilingual (job-related)",
+      "Lead follow-up",
+      "Inspection scheduling",
+      "Basic construction components knowledge"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 8.7,
+    "lastRelevantMonthsAgo": 0,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-15",
+      "overallPercentile": 0.455,
+      "subscales": {
+        "serviceOrientation": 0.33,
+        "conscientiousness": 0.343,
+        "problemSolving": 0.431
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_GA_PER",
+    "silverTags": [
+      "Strong assessment"
+    ]
+  },
+  {
+    "candId": "SM_061",
+    "name": "Rene Johnson",
+    "email": "renejohnson@example.com",
+    "location": {
+      "city": "Portland",
+      "state": "OR",
+      "milesToWorksite": 23
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-18",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Weekends",
+      "On-call rotation",
+      "M-F days",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Rene Johnson\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Warranty systems experience",
+      "Customer communication",
+      "Documentation & follow-up",
+      "Stakeholder updates",
+      "Inspection scheduling",
+      "Bilingual (job-related)",
+      "Safety audits",
+      "CRM",
+      "Basic construction components knowledge"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 9.0,
+    "lastRelevantMonthsAgo": 0,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-15",
+      "overallPercentile": 0.673,
+      "subscales": {
+        "serviceOrientation": 0.644,
+        "conscientiousness": 0.595,
+        "problemSolving": 0.625
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_GA_PER",
+    "silverTags": [
+      "Strong assessment"
+    ]
+  },
+  {
+    "candId": "SM_062",
+    "name": "Kai Carter",
+    "email": "kaicarter@example.com",
+    "location": {
+      "city": "Omaha",
+      "state": "NE",
+      "milesToWorksite": 38
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-12-01",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Kai Carter\n\nExperience Highlights:\n- Led community builds coordinating 30 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Blueprint/plan reading",
+      "Procore",
+      "Schedule management",
+      "Customer communication",
+      "Vendor/trade management",
+      "Quality control",
+      "Safety & code compliance",
+      "Issue triage",
+      "Inspection management",
+      "Cost management",
+      "Lead follow-up",
+      "Procore or Bluebeam"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 6.3,
+    "lastRelevantMonthsAgo": 1,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-15",
+      "overallPercentile": 0.673,
+      "subscales": {
+        "safety": 0.65,
+        "problemSolving": 0.712,
+        "conscientiousness": 0.672
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_AZ_PHX",
+    "silverTags": [
+      "Great culture add",
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_063",
+    "name": "Robin Miller",
+    "email": "robinmiller@example.com",
+    "location": {
+      "city": "Tampa",
+      "state": "FL",
+      "milesToWorksite": 50
+    },
+    "workAuth": "Unknown",
+    "earliestStart": "2025-11-15",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "M-F days",
+      "Early mornings",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Robin Miller\n\nExperience Highlights:\n- Led community builds coordinating 20 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Blueprint/plan reading",
+      "Schedule management",
+      "Vendor/trade management",
+      "Safety & code compliance",
+      "Punch/warranty coordination",
+      "Inspection management",
+      "Cost management",
+      "Mortgage basics",
+      "Vendor management",
+      "Procore or Bluebeam"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 5.9,
+    "lastRelevantMonthsAgo": 4,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-06",
+      "overallPercentile": 0.3,
+      "subscales": {
+        "safety": 0.229,
+        "problemSolving": 0.232,
+        "conscientiousness": 0.366
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_TX_CC",
+    "silverTags": [
+      "Strong assessment"
+    ]
+  },
+  {
+    "candId": "SM_064",
+    "name": "Sydney Moore",
+    "email": "sydneymoore@example.com",
+    "location": {
+      "city": "Colorado Springs",
+      "state": "CO",
+      "milesToWorksite": 54
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-11",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Weekends",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Sydney Moore\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": "data:text/plain;base64,U3lkbmV5IE1vb3JlCgpFeHBlcmllbmNlIEhpZ2hsaWdodHM6Ci0gRGlhZ25vc2VkIGhvbWVvd25lciBpc3N1ZXM7IHNjaGVkdWxlZCB0cmFkZSBwYXJ0bmVycyB0byBjb21wbGV0ZSB3YXJyYW50eSB3b3JrLgotIE1haW50YWluZWQgZGV0YWlsZWQgc2VydmljZSBsb2dzIGFuZCBkZWxpdmVyZWQgcHJvYWN0aXZlIHVwZGF0ZXMuCi0gRGUtZXNjYWxhdGVkIGNvbXBsZXggc2l0dWF0aW9ucyB0byBwcm90ZWN0IE5QUyBhbmQgc2F0aXNmYWN0aW9uLgotIEV2YWx1YXRlZCBwYXJ0bmVyIHBlcmZvcm1hbmNlIGFuZCBwcm92aWRlZCBmZWVkYmFjayB0byBtYW5hZ2VtZW50LgotIEV4cGVyaWVuY2Ugd2l0aCB3YXJyYW50eS9zZXJ2aWNlIGNvb3JkaW5hdGlvbiBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggY3VzdG9tZXIgY29tbXVuaWNhdGlvbiAmIGRlLWVzY2FsYXRpb24gaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIHNjaGVkdWxpbmcgdHJhZGVzIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50Lg==",
+    "resumeFileName": "Sydney_Moore_Resume.txt",
+    "parsedSkills": [
+      "Customer communication & de-escalation",
+      "Warranty systems experience",
+      "Bluebeam",
+      "Schedule creation",
+      "Documentation & follow-up",
+      "Warranty/service coordination",
+      "Scheduling trades",
+      "Bilingual (job-related)",
+      "Basic construction components knowledge"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 9.8,
+    "lastRelevantMonthsAgo": 6,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-01",
+      "overallPercentile": 0.456,
+      "subscales": {
+        "serviceOrientation": 0.402,
+        "conscientiousness": 0.388,
+        "problemSolving": 0.468
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_FL_JAX",
+    "silverTags": [
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_065",
+    "name": "Sasha Miller",
+    "email": "sashamiller@example.com",
+    "location": {
+      "city": "Albuquerque",
+      "state": "NM",
+      "milesToWorksite": 28
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-29",
+    "licenses": [],
+    "availability": [
+      "M-F days",
+      "On-site presence",
+      "Weekends",
+      "On-call rotation"
+    ],
+    "desiredComp": null,
+    "resumeText": "Sasha Miller\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": "data:text/plain;base64,U2FzaGEgTWlsbGVyCgpFeHBlcmllbmNlIEhpZ2hsaWdodHM6Ci0gRGlhZ25vc2VkIGhvbWVvd25lciBpc3N1ZXM7IHNjaGVkdWxlZCB0cmFkZSBwYXJ0bmVycyB0byBjb21wbGV0ZSB3YXJyYW50eSB3b3JrLgotIE1haW50YWluZWQgZGV0YWlsZWQgc2VydmljZSBsb2dzIGFuZCBkZWxpdmVyZWQgcHJvYWN0aXZlIHVwZGF0ZXMuCi0gRGUtZXNjYWxhdGVkIGNvbXBsZXggc2l0dWF0aW9ucyB0byBwcm90ZWN0IE5QUyBhbmQgc2F0aXNmYWN0aW9uLgotIEV2YWx1YXRlZCBwYXJ0bmVyIHBlcmZvcm1hbmNlIGFuZCBwcm92aWRlZCBmZWVkYmFjayB0byBtYW5hZ2VtZW50LgotIEV4cGVyaWVuY2Ugd2l0aCB3YXJyYW50eS9zZXJ2aWNlIGNvb3JkaW5hdGlvbiBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggY3VzdG9tZXIgY29tbXVuaWNhdGlvbiAmIGRlLWVzY2FsYXRpb24gaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIHNjaGVkdWxpbmcgdHJhZGVzIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50Lg==",
+    "resumeFileName": "Sasha_Miller_Resume.txt",
+    "parsedSkills": [
+      "Customer communication & de-escalation",
+      "Bluebeam",
+      "Schedule creation",
+      "Blueprint review",
+      "Warranty/service coordination",
+      "Scheduling trades",
+      "Bilingual (job-related)",
+      "Basic construction components knowledge"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 8.9,
+    "lastRelevantMonthsAgo": 5,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-23",
+      "overallPercentile": 0.741,
+      "subscales": {
+        "serviceOrientation": 0.643,
+        "conscientiousness": 0.773,
+        "problemSolving": 0.627
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_NV_LV",
+    "silverTags": [
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_066",
+    "name": "Taylor Phillips",
+    "email": "taylorphillips@example.com",
+    "location": {
+      "city": "Dallas",
+      "state": "TX",
+      "milesToWorksite": 44
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-12-01",
+    "licenses": [],
+    "availability": [
+      "Early mornings",
+      "Weekends",
+      "Evenings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Taylor Phillips\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Builder sales experience",
+      "Safety audits",
+      "Weekend availability",
+      "Lead follow-up",
+      "Mortgage basics",
+      "Vendor management",
+      "Mortgage basics understanding",
+      "Inspection scheduling"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 9.5,
+    "lastRelevantMonthsAgo": 0,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-23",
+      "overallPercentile": 0.356,
+      "subscales": {
+        "salesDrive": 0.414,
+        "serviceOrientation": 0.37,
+        "problemSolving": 0.315
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_NV_HEN",
+    "silverTags": [
+      "Strong assessment"
+    ]
+  },
+  {
+    "candId": "SM_067",
+    "name": "Ari Adams",
+    "email": "ariadams@example.com",
+    "location": {
+      "city": "Tampa",
+      "state": "FL",
+      "milesToWorksite": 12
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-26",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Evenings",
+      "On-site presence",
+      "On-call rotation",
+      "Early mornings",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Ari Adams\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Customer communication & de-escalation",
+      "Procore",
+      "Documentation & follow-up",
+      "Warranty/service coordination",
+      "Scheduling trades",
+      "Mortgage basics",
+      "CRM",
+      "Basic construction components knowledge"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 9.2,
+    "lastRelevantMonthsAgo": 6,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-30",
+      "overallPercentile": 0.72,
+      "subscales": {
+        "serviceOrientation": 0.646,
+        "conscientiousness": 0.622,
+        "problemSolving": 0.706
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_NV_LV",
+    "silverTags": [
+      "Strong assessment",
+      "Great culture add"
+    ]
+  },
+  {
+    "candId": "SM_068",
+    "name": "Hayden Clark",
+    "email": "haydenclark@example.com",
+    "location": {
+      "city": "El Paso",
+      "state": "TX",
+      "milesToWorksite": 42
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-05",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "Weekends",
+      "Evenings"
+    ],
+    "desiredComp": null,
+    "resumeText": "Hayden Clark\n\nExperience Highlights:\n- Qualified leads and managed CRM pipeline from first visit to close.\n- Executed community outreach and realtor partnerships to self-generate leads.\n- Guided buyers through mortgage pre-qualification and purchase agreements.\n- Maintained Welcome Home Center and model home readiness.\n- Experience with lead qualification in residential environment.\n- Experience with consultative selling in residential environment.\n- Experience with crm usage in residential environment.",
+    "resumeUrl": "data:text/plain;base64,SGF5ZGVuIENsYXJrCgpFeHBlcmllbmNlIEhpZ2hsaWdodHM6Ci0gUXVhbGlmaWVkIGxlYWRzIGFuZCBtYW5hZ2VkIENSTSBwaXBlbGluZSBmcm9tIGZpcnN0IHZpc2l0IHRvIGNsb3NlLgotIEV4ZWN1dGVkIGNvbW11bml0eSBvdXRyZWFjaCBhbmQgcmVhbHRvciBwYXJ0bmVyc2hpcHMgdG8gc2VsZi1nZW5lcmF0ZSBsZWFkcy4KLSBHdWlkZWQgYnV5ZXJzIHRocm91Z2ggbW9ydGdhZ2UgcHJlLXF1YWxpZmljYXRpb24gYW5kIHB1cmNoYXNlIGFncmVlbWVudHMuCi0gTWFpbnRhaW5lZCBXZWxjb21lIEhvbWUgQ2VudGVyIGFuZCBtb2RlbCBob21lIHJlYWRpbmVzcy4KLSBFeHBlcmllbmNlIHdpdGggbGVhZCBxdWFsaWZpY2F0aW9uIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50LgotIEV4cGVyaWVuY2Ugd2l0aCBjb25zdWx0YXRpdmUgc2VsbGluZyBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4KLSBFeHBlcmllbmNlIHdpdGggY3JtIHVzYWdlIGluIHJlc2lkZW50aWFsIGVudmlyb25tZW50Lg==",
+    "resumeFileName": "Hayden_Clark_Resume.txt",
+    "parsedSkills": [
+      "Warranty systems",
+      "Lead qualification",
+      "Consultative selling",
+      "Weekend availability",
+      "Stakeholder updates",
+      "CRM usage",
+      "Lead follow-up",
+      "Mortgage basics understanding"
+    ],
+    "roleAlignment": [
+      "Sell"
+    ],
+    "experienceYearsRelevant": 8.7,
+    "lastRelevantMonthsAgo": 3,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-16",
+      "overallPercentile": 0.491,
+      "subscales": {
+        "salesDrive": 0.339,
+        "serviceOrientation": 0.373,
+        "problemSolving": 0.513
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004192_NV_HEN",
+    "silverTags": [
+      "Local market"
+    ]
+  },
+  {
+    "candId": "SM_069",
+    "name": "Parker Lewis",
+    "email": "parkerlewis@example.com",
+    "location": {
+      "city": "Albuquerque",
+      "state": "NM",
+      "milesToWorksite": 45
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-24",
+    "licenses": [
+      "Valid Driver\u2019s License"
+    ],
+    "availability": [
+      "On-site presence",
+      "Evenings",
+      "On-call rotation",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Parker Lewis\n\nExperience Highlights:\n- Diagnosed homeowner issues; scheduled trade partners to complete warranty work.\n- Maintained detailed service logs and delivered proactive updates.\n- De-escalated complex situations to protect NPS and satisfaction.\n- Evaluated partner performance and provided feedback to management.\n- Experience with warranty/service coordination in residential environment.\n- Experience with customer communication & de-escalation in residential environment.\n- Experience with scheduling trades in residential environment.",
+    "resumeUrl": null,
+    "resumeFileName": null,
+    "parsedSkills": [
+      "Customer communication & de-escalation",
+      "Warranty systems experience",
+      "Customer communication",
+      "Warranty/service coordination",
+      "Stakeholder updates",
+      "Scheduling trades",
+      "Bilingual (job-related)",
+      "Mortgage basics",
+      "CRM",
+      "Basic construction components knowledge"
+    ],
+    "roleAlignment": [
+      "Care"
+    ],
+    "experienceYearsRelevant": 9.6,
+    "lastRelevantMonthsAgo": 3,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-10-12",
+      "overallPercentile": 0.833,
+      "subscales": {
+        "serviceOrientation": 0.774,
+        "conscientiousness": 0.739,
+        "problemSolving": 0.74
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004244_GA_PER",
+    "silverTags": [
+      "Runner-up"
+    ]
+  },
+  {
+    "candId": "SM_070",
+    "name": "Micah Allen",
+    "email": "micahallen@example.com",
+    "location": {
+      "city": "San Jose",
+      "state": "CA",
+      "milesToWorksite": 56
+    },
+    "workAuth": "US Work Authorization - Yes",
+    "earliestStart": "2025-11-17",
+    "licenses": [],
+    "availability": [
+      "M-F days",
+      "Early mornings",
+      "Flexible hours"
+    ],
+    "desiredComp": null,
+    "resumeText": "Micah Allen\n\nExperience Highlights:\n- Led community builds coordinating 21 trade partners; ensured schedule adherence.\n- Implemented safety program with zero lost-time incidents; maintained code compliance.\n- Reviewed blueprints and conducted pre-close inspections; resolved punch items.\n- Managed cost controls and approved POs and change orders.\n- Experience with vendor/trade management in residential environment.\n- Experience with schedule management in residential environment.\n- Experience with safety & code compliance in residential environment.",
+    "resumeUrl": "data:text/plain;base64,TWljYWggQWxsZW4KCkV4cGVyaWVuY2UgSGlnaGxpZ2h0czoKLSBMZWQgY29tbXVuaXR5IGJ1aWxkcyBjb29yZGluYXRpbmcgMjEgdHJhZGUgcGFydG5lcnM7IGVuc3VyZWQgc2NoZWR1bGUgYWRoZXJlbmNlLgotIEltcGxlbWVudGVkIHNhZmV0eSBwcm9ncmFtIHdpdGggemVybyBsb3N0LXRpbWUgaW5jaWRlbnRzOyBtYWludGFpbmVkIGNvZGUgY29tcGxpYW5jZS4KLSBSZXZpZXdlZCBibHVlcHJpbnRzIGFuZCBjb25kdWN0ZWQgcHJlLWNsb3NlIGluc3BlY3Rpb25zOyByZXNvbHZlZCBwdW5jaCBpdGVtcy4KLSBNYW5hZ2VkIGNvc3QgY29udHJvbHMgYW5kIGFwcHJvdmVkIFBPcyBhbmQgY2hhbmdlIG9yZGVycy4KLSBFeHBlcmllbmNlIHdpdGggdmVuZG9yL3RyYWRlIG1hbmFnZW1lbnQgaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIHNjaGVkdWxlIG1hbmFnZW1lbnQgaW4gcmVzaWRlbnRpYWwgZW52aXJvbm1lbnQuCi0gRXhwZXJpZW5jZSB3aXRoIHNhZmV0eSAmIGNvZGUgY29tcGxpYW5jZSBpbiByZXNpZGVudGlhbCBlbnZpcm9ubWVudC4=",
+    "resumeFileName": "Micah_Allen_Resume.txt",
+    "parsedSkills": [
+      "Schedule management",
+      "Bluebeam",
+      "Vendor/trade management",
+      "Blueprint review",
+      "Stakeholder updates",
+      "Cost management",
+      "Inspection management",
+      "Lead follow-up",
+      "Vendor management",
+      "Procore or Bluebeam"
+    ],
+    "roleAlignment": [
+      "Build"
+    ],
+    "experienceYearsRelevant": 2.5,
+    "lastRelevantMonthsAgo": 1,
+    "assessment": {
+      "provider": "Paradox",
+      "date": "2025-09-13",
+      "overallPercentile": 0.46,
+      "subscales": {
+        "safety": 0.465,
+        "problemSolving": 0.394,
+        "conscientiousness": 0.525
+      }
+    },
+    "isSilverMedalist": true,
+    "silverSourceReqId": "R25_0000004344_TX_SAT",
+    "silverTags": [
+      "Local market",
+      "Strong assessment"
+    ]
+  }
+]
