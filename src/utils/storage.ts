@@ -54,7 +54,14 @@ export function initializeData(forceReset = false): void {
     });
 
     // Use imported JSON data instead of generating
-    let allCandidates: Record<string, Candidate[]> = lennarCandidatesData as Record<string, Candidate[]>;
+    // Cast via unknown, then normalize each candidate to tolerate desiredComp: null
+    const byReqRaw = lennarCandidatesData as unknown as Record<string, any[]>;
+    let allCandidates: Record<string, Candidate[]> = Object.fromEntries(
+      Object.entries(byReqRaw).map(([k, arr]) => [
+        k,
+        arr.map((c: any) => ({ ...c, desiredComp: c?.desiredComp ?? null })) as Candidate[]
+      ])
+    );
 
     // Backfill PreScreen data for all candidates
     Object.keys(allCandidates).forEach(reqId => {
@@ -62,7 +69,11 @@ export function initializeData(forceReset = false): void {
     });
 
     // Use imported silver medalists instead of generating
-    let silverPool = (lennarSilverMedalistsData as Candidate[]).map(backfillPreScreen);
+    const silverRaw = lennarSilverMedalistsData as unknown as any[];
+    let silverPool: Candidate[] = silverRaw.map(
+      (c: any) => ({ ...c, desiredComp: c?.desiredComp ?? null })
+    ) as Candidate[];
+    silverPool = silverPool.map(backfillPreScreen);
 
     // Save to localStorage
     localStorage.setItem(STORAGE_KEYS.CANDIDATES, JSON.stringify(allCandidates));

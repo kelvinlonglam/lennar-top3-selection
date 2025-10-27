@@ -165,6 +165,8 @@ export function TopThreeSlate({
         notes={notes.filter(n => n.candId === selectedCandidate?.candId)}
         userRole={userRole}
         onSaveNote={handleSaveNote}
+        // No-op for now; drawer itself guards recruiter-only behavior.
+        onSavePreScreen={() => {}}
       />
 
       {/* Decline Modal */}

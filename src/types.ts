@@ -57,7 +57,8 @@ export interface Candidate {
   earliestStart?: string;
   licenses: string[];
   availability: string[];
-  desiredComp?: number;
+  // JSON packs may provide null when not specified; accept null to match the data.
+  desiredComp?: number | null;
   resumeText: string;
   /** NEW: optional resume file URL (data URL or blob) */
   resumeUrl?: string;

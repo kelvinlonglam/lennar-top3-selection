@@ -18,7 +18,7 @@ interface CandidateDrawerProps {
   notes: Note[];
   userRole: 'Recruiter' | 'HiringManager';
   onSaveNote: (note: string) => void;
-  onSavePreScreen: (preScreen: PreScreen) => void;
+  onSavePreScreen?: (preScreen: PreScreen) => void; // recruiter only (optional)
 }
 
 type TabType = 'summary' | 'evidence' | 'resume';
@@ -65,7 +65,8 @@ export function CandidateDrawer({
   };
 
   const handleSavePreScreen = (preScreen: PreScreen) => {
-    onSavePreScreen(preScreen);
+    // Safe-call; handler may be omitted in HM view or until wired up.
+    onSavePreScreen?.(preScreen);
   };
 
   // Format helpers
